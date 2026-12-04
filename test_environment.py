@@ -1,4 +1,4 @@
-"""Validate Phase 1 and print reproducible market diagnostics."""
+"""Validate the market configuration and print numerical diagnostics."""
 
 from decimal import Decimal
 from importlib.metadata import version
@@ -203,7 +203,7 @@ def main():
 
 
 def validate_common_mdp():
-    """Run six validation groups in addition to the Phase 1 checks."""
+    """Run six common MDP validation groups after the configuration checks."""
     import math
     import unittest
 
