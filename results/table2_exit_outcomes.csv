@@ -1,0 +1,3 @@
+Policy,Lower exit fraction,Upper exit fraction,Mean weeks to exit
+Exploring Starts,1.0,0.0,126318.5799
+epsilon=0.05,0.0634,0.9366,3174.5718

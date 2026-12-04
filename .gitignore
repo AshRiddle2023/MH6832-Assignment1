@@ -1,0 +1,51 @@
+# Local runtime and editor state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary output and LaTeX build files
+*.log
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+/verified_outputs/
+
+# Local credentials and secret configuration
+.env
+.env.*
+.aws/
+.ssh/
+.netrc
+.pypirc
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.*
+credentials.*
+/.git-credentials
+
+# Instructor materials, student report and local development notes
+/MH6832_Assignment_Instructions.pdf
+/report/
+/results/assignment_instructions_extracted.txt
+/results/phase*_summary.md
+/results/final_audit_summary.md
+/results/final_compliance_checklist.md
+/results/report_ready_material.md
+/results/report_compliance_checklist.md
+/results/final_submission_checklist.md

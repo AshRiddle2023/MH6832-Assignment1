@@ -1,0 +1,5001 @@
+policy,episode,weeks,exit
+Conservative,1,63,Low
+Conservative,2,81,Low
+Conservative,3,80,Low
+Conservative,4,81,Low
+Conservative,5,63,Low
+Conservative,6,67,Low
+Conservative,7,69,Low
+Conservative,8,61,Low
+Conservative,9,67,Low
+Conservative,10,72,Low
+Conservative,11,48,Low
+Conservative,12,77,Low
+Conservative,13,50,Low
+Conservative,14,70,Low
+Conservative,15,79,Low
+Conservative,16,82,Low
+Conservative,17,54,Low
+Conservative,18,90,Low
+Conservative,19,70,Low
+Conservative,20,50,Low
+Conservative,21,83,Low
+Conservative,22,60,Low
+Conservative,23,50,Low
+Conservative,24,67,Low
+Conservative,25,70,Low
+Conservative,26,77,Low
+Conservative,27,58,Low
+Conservative,28,68,Low
+Conservative,29,82,Low
+Conservative,30,78,Low
+Conservative,31,59,Low
+Conservative,32,67,Low
+Conservative,33,71,Low
+Conservative,34,63,Low
+Conservative,35,71,Low
+Conservative,36,85,Low
+Conservative,37,70,Low
+Conservative,38,87,Low
+Conservative,39,60,Low
+Conservative,40,84,Low
+Conservative,41,61,Low
+Conservative,42,65,Low
+Conservative,43,65,Low
+Conservative,44,70,Low
+Conservative,45,63,Low
+Conservative,46,86,Low
+Conservative,47,54,Low
+Conservative,48,53,Low
+Conservative,49,82,Low
+Conservative,50,52,Low
+Conservative,51,67,Low
+Conservative,52,66,Low
+Conservative,53,63,Low
+Conservative,54,59,Low
+Conservative,55,73,Low
+Conservative,56,66,Low
+Conservative,57,49,Low
+Conservative,58,58,Low
+Conservative,59,69,Low
+Conservative,60,91,Low
+Conservative,61,80,Low
+Conservative,62,67,Low
+Conservative,63,94,Low
+Conservative,64,65,Low
+Conservative,65,67,Low
+Conservative,66,61,Low
+Conservative,67,76,Low
+Conservative,68,54,Low
+Conservative,69,53,Low
+Conservative,70,49,Low
+Conservative,71,77,Low
+Conservative,72,62,Low
+Conservative,73,79,Low
+Conservative,74,63,Low
+Conservative,75,57,Low
+Conservative,76,70,Low
+Conservative,77,58,Low
+Conservative,78,69,Low
+Conservative,79,77,Low
+Conservative,80,33,Low
+Conservative,81,81,Low
+Conservative,82,86,Low
+Conservative,83,83,Low
+Conservative,84,57,Low
+Conservative,85,44,Low
+Conservative,86,66,Low
+Conservative,87,54,Low
+Conservative,88,60,Low
+Conservative,89,75,Low
+Conservative,90,75,Low
+Conservative,91,65,Low
+Conservative,92,75,Low
+Conservative,93,47,Low
+Conservative,94,55,Low
+Conservative,95,76,Low
+Conservative,96,66,Low
+Conservative,97,58,Low
+Conservative,98,64,Low
+Conservative,99,74,Low
+Conservative,100,83,Low
+Conservative,101,62,Low
+Conservative,102,73,Low
+Conservative,103,73,Low
+Conservative,104,55,Low
+Conservative,105,60,Low
+Conservative,106,67,Low
+Conservative,107,61,Low
+Conservative,108,70,Low
+Conservative,109,76,Low
+Conservative,110,71,Low
+Conservative,111,55,Low
+Conservative,112,77,Low
+Conservative,113,44,Low
+Conservative,114,67,Low
+Conservative,115,81,Low
+Conservative,116,75,Low
+Conservative,117,52,Low
+Conservative,118,57,Low
+Conservative,119,66,Low
+Conservative,120,66,Low
+Conservative,121,58,Low
+Conservative,122,70,Low
+Conservative,123,76,Low
+Conservative,124,69,Low
+Conservative,125,83,Low
+Conservative,126,64,Low
+Conservative,127,62,Low
+Conservative,128,67,Low
+Conservative,129,46,Low
+Conservative,130,63,Low
+Conservative,131,65,Low
+Conservative,132,77,Low
+Conservative,133,72,Low
+Conservative,134,70,Low
+Conservative,135,51,Low
+Conservative,136,66,Low
+Conservative,137,85,Low
+Conservative,138,64,Low
+Conservative,139,81,Low
+Conservative,140,55,Low
+Conservative,141,92,Low
+Conservative,142,49,Low
+Conservative,143,74,Low
+Conservative,144,90,Low
+Conservative,145,76,Low
+Conservative,146,81,Low
+Conservative,147,60,Low
+Conservative,148,93,Low
+Conservative,149,65,Low
+Conservative,150,75,Low
+Conservative,151,67,Low
+Conservative,152,89,Low
+Conservative,153,81,Low
+Conservative,154,64,Low
+Conservative,155,57,Low
+Conservative,156,80,Low
+Conservative,157,74,Low
+Conservative,158,79,Low
+Conservative,159,58,Low
+Conservative,160,55,Low
+Conservative,161,48,Low
+Conservative,162,54,Low
+Conservative,163,73,Low
+Conservative,164,62,Low
+Conservative,165,60,Low
+Conservative,166,64,Low
+Conservative,167,75,Low
+Conservative,168,58,Low
+Conservative,169,70,Low
+Conservative,170,52,Low
+Conservative,171,57,Low
+Conservative,172,66,Low
+Conservative,173,55,Low
+Conservative,174,55,Low
+Conservative,175,64,Low
+Conservative,176,55,Low
+Conservative,177,69,Low
+Conservative,178,75,Low
+Conservative,179,67,Low
+Conservative,180,97,Low
+Conservative,181,56,Low
+Conservative,182,73,Low
+Conservative,183,65,Low
+Conservative,184,49,Low
+Conservative,185,78,Low
+Conservative,186,76,Low
+Conservative,187,50,Low
+Conservative,188,60,Low
+Conservative,189,70,Low
+Conservative,190,69,Low
+Conservative,191,68,Low
+Conservative,192,96,Low
+Conservative,193,66,Low
+Conservative,194,78,Low
+Conservative,195,78,Low
+Conservative,196,69,Low
+Conservative,197,85,Low
+Conservative,198,55,Low
+Conservative,199,82,Low
+Conservative,200,68,Low
+Conservative,201,51,Low
+Conservative,202,85,Low
+Conservative,203,66,Low
+Conservative,204,73,Low
+Conservative,205,69,Low
+Conservative,206,62,Low
+Conservative,207,59,Low
+Conservative,208,87,Low
+Conservative,209,85,Low
+Conservative,210,74,Low
+Conservative,211,71,Low
+Conservative,212,76,Low
+Conservative,213,57,Low
+Conservative,214,63,Low
+Conservative,215,81,Low
+Conservative,216,72,Low
+Conservative,217,71,Low
+Conservative,218,57,Low
+Conservative,219,61,Low
+Conservative,220,67,Low
+Conservative,221,53,Low
+Conservative,222,78,Low
+Conservative,223,65,Low
+Conservative,224,60,Low
+Conservative,225,76,Low
+Conservative,226,73,Low
+Conservative,227,86,Low
+Conservative,228,61,Low
+Conservative,229,76,Low
+Conservative,230,64,Low
+Conservative,231,68,Low
+Conservative,232,73,Low
+Conservative,233,71,Low
+Conservative,234,60,Low
+Conservative,235,79,Low
+Conservative,236,57,Low
+Conservative,237,61,Low
+Conservative,238,68,Low
+Conservative,239,89,Low
+Conservative,240,75,Low
+Conservative,241,80,Low
+Conservative,242,54,Low
+Conservative,243,69,Low
+Conservative,244,73,Low
+Conservative,245,79,Low
+Conservative,246,53,Low
+Conservative,247,69,Low
+Conservative,248,60,Low
+Conservative,249,67,Low
+Conservative,250,59,Low
+Conservative,251,74,Low
+Conservative,252,44,Low
+Conservative,253,57,Low
+Conservative,254,78,Low
+Conservative,255,88,Low
+Conservative,256,53,Low
+Conservative,257,89,Low
+Conservative,258,80,Low
+Conservative,259,61,Low
+Conservative,260,76,Low
+Conservative,261,63,Low
+Conservative,262,74,Low
+Conservative,263,89,Low
+Conservative,264,61,Low
+Conservative,265,60,Low
+Conservative,266,73,Low
+Conservative,267,65,Low
+Conservative,268,95,Low
+Conservative,269,83,Low
+Conservative,270,59,Low
+Conservative,271,61,Low
+Conservative,272,83,Low
+Conservative,273,59,Low
+Conservative,274,52,Low
+Conservative,275,76,Low
+Conservative,276,67,Low
+Conservative,277,52,Low
+Conservative,278,45,Low
+Conservative,279,65,Low
+Conservative,280,58,Low
+Conservative,281,66,Low
+Conservative,282,77,Low
+Conservative,283,90,Low
+Conservative,284,86,Low
+Conservative,285,66,Low
+Conservative,286,87,Low
+Conservative,287,65,Low
+Conservative,288,71,Low
+Conservative,289,55,Low
+Conservative,290,71,Low
+Conservative,291,66,Low
+Conservative,292,56,Low
+Conservative,293,84,Low
+Conservative,294,60,Low
+Conservative,295,64,Low
+Conservative,296,79,Low
+Conservative,297,58,Low
+Conservative,298,68,Low
+Conservative,299,53,Low
+Conservative,300,65,Low
+Conservative,301,76,Low
+Conservative,302,47,Low
+Conservative,303,68,Low
+Conservative,304,53,Low
+Conservative,305,68,Low
+Conservative,306,89,Low
+Conservative,307,71,Low
+Conservative,308,90,Low
+Conservative,309,66,Low
+Conservative,310,94,Low
+Conservative,311,52,Low
+Conservative,312,45,Low
+Conservative,313,60,Low
+Conservative,314,67,Low
+Conservative,315,47,Low
+Conservative,316,89,Low
+Conservative,317,64,Low
+Conservative,318,81,Low
+Conservative,319,55,Low
+Conservative,320,74,Low
+Conservative,321,63,Low
+Conservative,322,76,Low
+Conservative,323,51,Low
+Conservative,324,50,Low
+Conservative,325,80,Low
+Conservative,326,66,Low
+Conservative,327,64,Low
+Conservative,328,82,Low
+Conservative,329,49,Low
+Conservative,330,60,Low
+Conservative,331,93,Low
+Conservative,332,74,Low
+Conservative,333,58,Low
+Conservative,334,53,Low
+Conservative,335,110,Low
+Conservative,336,64,Low
+Conservative,337,57,Low
+Conservative,338,66,Low
+Conservative,339,61,Low
+Conservative,340,66,Low
+Conservative,341,95,Low
+Conservative,342,77,Low
+Conservative,343,52,Low
+Conservative,344,83,Low
+Conservative,345,78,Low
+Conservative,346,58,Low
+Conservative,347,74,Low
+Conservative,348,80,Low
+Conservative,349,58,Low
+Conservative,350,74,Low
+Conservative,351,59,Low
+Conservative,352,61,Low
+Conservative,353,58,Low
+Conservative,354,62,Low
+Conservative,355,74,Low
+Conservative,356,68,Low
+Conservative,357,63,Low
+Conservative,358,85,Low
+Conservative,359,105,Low
+Conservative,360,54,Low
+Conservative,361,68,Low
+Conservative,362,61,Low
+Conservative,363,52,Low
+Conservative,364,64,Low
+Conservative,365,65,Low
+Conservative,366,51,Low
+Conservative,367,69,Low
+Conservative,368,66,Low
+Conservative,369,76,Low
+Conservative,370,77,Low
+Conservative,371,63,Low
+Conservative,372,74,Low
+Conservative,373,41,Low
+Conservative,374,72,Low
+Conservative,375,86,Low
+Conservative,376,70,Low
+Conservative,377,66,Low
+Conservative,378,94,Low
+Conservative,379,74,Low
+Conservative,380,94,Low
+Conservative,381,55,Low
+Conservative,382,71,Low
+Conservative,383,48,Low
+Conservative,384,50,Low
+Conservative,385,81,Low
+Conservative,386,60,Low
+Conservative,387,67,Low
+Conservative,388,62,Low
+Conservative,389,69,Low
+Conservative,390,57,Low
+Conservative,391,53,Low
+Conservative,392,64,Low
+Conservative,393,64,Low
+Conservative,394,45,Low
+Conservative,395,96,Low
+Conservative,396,60,Low
+Conservative,397,70,Low
+Conservative,398,69,Low
+Conservative,399,76,Low
+Conservative,400,63,Low
+Conservative,401,62,Low
+Conservative,402,78,Low
+Conservative,403,63,Low
+Conservative,404,59,Low
+Conservative,405,66,Low
+Conservative,406,64,Low
+Conservative,407,78,Low
+Conservative,408,84,Low
+Conservative,409,79,Low
+Conservative,410,70,Low
+Conservative,411,59,Low
+Conservative,412,72,Low
+Conservative,413,52,Low
+Conservative,414,59,Low
+Conservative,415,50,Low
+Conservative,416,58,Low
+Conservative,417,63,Low
+Conservative,418,78,Low
+Conservative,419,68,Low
+Conservative,420,62,Low
+Conservative,421,80,Low
+Conservative,422,80,Low
+Conservative,423,72,Low
+Conservative,424,72,Low
+Conservative,425,72,Low
+Conservative,426,68,Low
+Conservative,427,70,Low
+Conservative,428,60,Low
+Conservative,429,70,Low
+Conservative,430,76,Low
+Conservative,431,64,Low
+Conservative,432,62,Low
+Conservative,433,70,Low
+Conservative,434,61,Low
+Conservative,435,72,Low
+Conservative,436,50,Low
+Conservative,437,74,Low
+Conservative,438,82,Low
+Conservative,439,68,Low
+Conservative,440,78,Low
+Conservative,441,64,Low
+Conservative,442,54,Low
+Conservative,443,62,Low
+Conservative,444,57,Low
+Conservative,445,63,Low
+Conservative,446,60,Low
+Conservative,447,67,Low
+Conservative,448,83,Low
+Conservative,449,64,Low
+Conservative,450,55,Low
+Conservative,451,72,Low
+Conservative,452,78,Low
+Conservative,453,70,Low
+Conservative,454,78,Low
+Conservative,455,71,Low
+Conservative,456,63,Low
+Conservative,457,69,Low
+Conservative,458,78,Low
+Conservative,459,74,Low
+Conservative,460,65,Low
+Conservative,461,64,Low
+Conservative,462,75,Low
+Conservative,463,75,Low
+Conservative,464,62,Low
+Conservative,465,70,Low
+Conservative,466,59,Low
+Conservative,467,61,Low
+Conservative,468,63,Low
+Conservative,469,62,Low
+Conservative,470,98,Low
+Conservative,471,86,Low
+Conservative,472,58,Low
+Conservative,473,59,Low
+Conservative,474,65,Low
+Conservative,475,64,Low
+Conservative,476,61,Low
+Conservative,477,74,Low
+Conservative,478,83,Low
+Conservative,479,70,Low
+Conservative,480,59,Low
+Conservative,481,61,Low
+Conservative,482,64,Low
+Conservative,483,45,Low
+Conservative,484,69,Low
+Conservative,485,96,Low
+Conservative,486,76,Low
+Conservative,487,52,Low
+Conservative,488,79,Low
+Conservative,489,81,Low
+Conservative,490,89,Low
+Conservative,491,94,Low
+Conservative,492,71,Low
+Conservative,493,79,Low
+Conservative,494,57,Low
+Conservative,495,58,Low
+Conservative,496,42,Low
+Conservative,497,63,Low
+Conservative,498,83,Low
+Conservative,499,59,Low
+Conservative,500,59,Low
+Conservative,501,86,Low
+Conservative,502,56,Low
+Conservative,503,73,Low
+Conservative,504,70,Low
+Conservative,505,85,Low
+Conservative,506,72,Low
+Conservative,507,67,Low
+Conservative,508,75,Low
+Conservative,509,91,Low
+Conservative,510,67,Low
+Conservative,511,48,Low
+Conservative,512,69,Low
+Conservative,513,64,Low
+Conservative,514,72,Low
+Conservative,515,72,Low
+Conservative,516,69,Low
+Conservative,517,65,Low
+Conservative,518,63,Low
+Conservative,519,63,Low
+Conservative,520,52,Low
+Conservative,521,52,Low
+Conservative,522,86,Low
+Conservative,523,53,Low
+Conservative,524,59,Low
+Conservative,525,71,Low
+Conservative,526,71,Low
+Conservative,527,62,Low
+Conservative,528,55,Low
+Conservative,529,51,Low
+Conservative,530,52,Low
+Conservative,531,91,Low
+Conservative,532,94,Low
+Conservative,533,80,Low
+Conservative,534,57,Low
+Conservative,535,47,Low
+Conservative,536,77,Low
+Conservative,537,57,Low
+Conservative,538,93,Low
+Conservative,539,60,Low
+Conservative,540,81,Low
+Conservative,541,88,Low
+Conservative,542,76,Low
+Conservative,543,61,Low
+Conservative,544,53,Low
+Conservative,545,94,Low
+Conservative,546,44,Low
+Conservative,547,46,Low
+Conservative,548,68,Low
+Conservative,549,75,Low
+Conservative,550,73,Low
+Conservative,551,52,Low
+Conservative,552,79,Low
+Conservative,553,78,Low
+Conservative,554,74,Low
+Conservative,555,73,Low
+Conservative,556,78,Low
+Conservative,557,69,Low
+Conservative,558,61,Low
+Conservative,559,77,Low
+Conservative,560,63,Low
+Conservative,561,102,Low
+Conservative,562,73,Low
+Conservative,563,69,Low
+Conservative,564,53,Low
+Conservative,565,81,Low
+Conservative,566,59,Low
+Conservative,567,44,Low
+Conservative,568,59,Low
+Conservative,569,100,Low
+Conservative,570,70,Low
+Conservative,571,55,Low
+Conservative,572,75,Low
+Conservative,573,90,Low
+Conservative,574,81,Low
+Conservative,575,56,Low
+Conservative,576,77,Low
+Conservative,577,43,Low
+Conservative,578,55,Low
+Conservative,579,71,Low
+Conservative,580,60,Low
+Conservative,581,74,Low
+Conservative,582,52,Low
+Conservative,583,68,Low
+Conservative,584,62,Low
+Conservative,585,59,Low
+Conservative,586,70,Low
+Conservative,587,96,Low
+Conservative,588,62,Low
+Conservative,589,56,Low
+Conservative,590,50,Low
+Conservative,591,60,Low
+Conservative,592,78,Low
+Conservative,593,92,Low
+Conservative,594,68,Low
+Conservative,595,77,Low
+Conservative,596,75,Low
+Conservative,597,46,Low
+Conservative,598,75,Low
+Conservative,599,63,Low
+Conservative,600,62,Low
+Conservative,601,91,Low
+Conservative,602,59,Low
+Conservative,603,52,Low
+Conservative,604,79,Low
+Conservative,605,74,Low
+Conservative,606,75,Low
+Conservative,607,50,Low
+Conservative,608,65,Low
+Conservative,609,50,Low
+Conservative,610,84,Low
+Conservative,611,111,Low
+Conservative,612,50,Low
+Conservative,613,72,Low
+Conservative,614,56,Low
+Conservative,615,79,Low
+Conservative,616,61,Low
+Conservative,617,70,Low
+Conservative,618,86,Low
+Conservative,619,51,Low
+Conservative,620,47,Low
+Conservative,621,91,Low
+Conservative,622,67,Low
+Conservative,623,65,Low
+Conservative,624,67,Low
+Conservative,625,73,Low
+Conservative,626,64,Low
+Conservative,627,80,Low
+Conservative,628,91,Low
+Conservative,629,64,Low
+Conservative,630,72,Low
+Conservative,631,70,Low
+Conservative,632,73,Low
+Conservative,633,89,Low
+Conservative,634,57,Low
+Conservative,635,82,Low
+Conservative,636,75,Low
+Conservative,637,84,Low
+Conservative,638,65,Low
+Conservative,639,68,Low
+Conservative,640,62,Low
+Conservative,641,61,Low
+Conservative,642,49,Low
+Conservative,643,89,Low
+Conservative,644,58,Low
+Conservative,645,63,Low
+Conservative,646,65,Low
+Conservative,647,74,Low
+Conservative,648,78,Low
+Conservative,649,68,Low
+Conservative,650,73,Low
+Conservative,651,65,Low
+Conservative,652,73,Low
+Conservative,653,60,Low
+Conservative,654,109,Low
+Conservative,655,73,Low
+Conservative,656,55,Low
+Conservative,657,72,Low
+Conservative,658,61,Low
+Conservative,659,55,Low
+Conservative,660,64,Low
+Conservative,661,82,Low
+Conservative,662,65,Low
+Conservative,663,82,Low
+Conservative,664,44,Low
+Conservative,665,61,Low
+Conservative,666,58,Low
+Conservative,667,54,Low
+Conservative,668,56,Low
+Conservative,669,80,Low
+Conservative,670,58,Low
+Conservative,671,65,Low
+Conservative,672,49,Low
+Conservative,673,54,Low
+Conservative,674,70,Low
+Conservative,675,62,Low
+Conservative,676,76,Low
+Conservative,677,47,Low
+Conservative,678,54,Low
+Conservative,679,62,Low
+Conservative,680,80,Low
+Conservative,681,78,Low
+Conservative,682,61,Low
+Conservative,683,49,Low
+Conservative,684,66,Low
+Conservative,685,56,Low
+Conservative,686,82,Low
+Conservative,687,64,Low
+Conservative,688,58,Low
+Conservative,689,58,Low
+Conservative,690,62,Low
+Conservative,691,65,Low
+Conservative,692,48,Low
+Conservative,693,61,Low
+Conservative,694,58,Low
+Conservative,695,57,Low
+Conservative,696,55,Low
+Conservative,697,84,Low
+Conservative,698,54,Low
+Conservative,699,86,Low
+Conservative,700,57,Low
+Conservative,701,72,Low
+Conservative,702,79,Low
+Conservative,703,56,Low
+Conservative,704,89,Low
+Conservative,705,74,Low
+Conservative,706,69,Low
+Conservative,707,54,Low
+Conservative,708,56,Low
+Conservative,709,57,Low
+Conservative,710,75,Low
+Conservative,711,80,Low
+Conservative,712,84,Low
+Conservative,713,50,Low
+Conservative,714,71,Low
+Conservative,715,59,Low
+Conservative,716,90,Low
+Conservative,717,61,Low
+Conservative,718,67,Low
+Conservative,719,69,Low
+Conservative,720,69,Low
+Conservative,721,81,Low
+Conservative,722,87,Low
+Conservative,723,72,Low
+Conservative,724,109,Low
+Conservative,725,49,Low
+Conservative,726,80,Low
+Conservative,727,68,Low
+Conservative,728,60,Low
+Conservative,729,73,Low
+Conservative,730,58,Low
+Conservative,731,41,Low
+Conservative,732,56,Low
+Conservative,733,56,Low
+Conservative,734,59,Low
+Conservative,735,66,Low
+Conservative,736,78,Low
+Conservative,737,73,Low
+Conservative,738,87,Low
+Conservative,739,67,Low
+Conservative,740,56,Low
+Conservative,741,54,Low
+Conservative,742,57,Low
+Conservative,743,57,Low
+Conservative,744,68,Low
+Conservative,745,68,Low
+Conservative,746,52,Low
+Conservative,747,75,Low
+Conservative,748,68,Low
+Conservative,749,49,Low
+Conservative,750,81,Low
+Conservative,751,78,Low
+Conservative,752,51,Low
+Conservative,753,49,Low
+Conservative,754,65,Low
+Conservative,755,73,Low
+Conservative,756,68,Low
+Conservative,757,56,Low
+Conservative,758,87,Low
+Conservative,759,86,Low
+Conservative,760,80,Low
+Conservative,761,77,Low
+Conservative,762,53,Low
+Conservative,763,57,Low
+Conservative,764,56,Low
+Conservative,765,83,Low
+Conservative,766,59,Low
+Conservative,767,50,Low
+Conservative,768,65,Low
+Conservative,769,63,Low
+Conservative,770,52,Low
+Conservative,771,48,Low
+Conservative,772,61,Low
+Conservative,773,63,Low
+Conservative,774,51,Low
+Conservative,775,73,Low
+Conservative,776,81,Low
+Conservative,777,64,Low
+Conservative,778,62,Low
+Conservative,779,66,Low
+Conservative,780,57,Low
+Conservative,781,67,Low
+Conservative,782,57,Low
+Conservative,783,76,Low
+Conservative,784,68,Low
+Conservative,785,78,Low
+Conservative,786,68,Low
+Conservative,787,45,Low
+Conservative,788,78,Low
+Conservative,789,75,Low
+Conservative,790,80,Low
+Conservative,791,64,Low
+Conservative,792,56,Low
+Conservative,793,80,Low
+Conservative,794,66,Low
+Conservative,795,56,Low
+Conservative,796,65,Low
+Conservative,797,98,Low
+Conservative,798,78,Low
+Conservative,799,115,Low
+Conservative,800,53,Low
+Conservative,801,54,Low
+Conservative,802,74,Low
+Conservative,803,102,Low
+Conservative,804,63,Low
+Conservative,805,78,Low
+Conservative,806,56,Low
+Conservative,807,55,Low
+Conservative,808,68,Low
+Conservative,809,73,Low
+Conservative,810,53,Low
+Conservative,811,73,Low
+Conservative,812,83,Low
+Conservative,813,90,Low
+Conservative,814,49,Low
+Conservative,815,63,Low
+Conservative,816,76,Low
+Conservative,817,61,Low
+Conservative,818,69,Low
+Conservative,819,70,Low
+Conservative,820,73,Low
+Conservative,821,60,Low
+Conservative,822,66,Low
+Conservative,823,72,Low
+Conservative,824,56,Low
+Conservative,825,69,Low
+Conservative,826,62,Low
+Conservative,827,57,Low
+Conservative,828,62,Low
+Conservative,829,75,Low
+Conservative,830,80,Low
+Conservative,831,60,Low
+Conservative,832,58,Low
+Conservative,833,86,Low
+Conservative,834,62,Low
+Conservative,835,70,Low
+Conservative,836,51,Low
+Conservative,837,59,Low
+Conservative,838,75,Low
+Conservative,839,61,Low
+Conservative,840,60,Low
+Conservative,841,84,Low
+Conservative,842,67,Low
+Conservative,843,57,Low
+Conservative,844,76,Low
+Conservative,845,65,Low
+Conservative,846,51,Low
+Conservative,847,66,Low
+Conservative,848,73,Low
+Conservative,849,70,Low
+Conservative,850,67,Low
+Conservative,851,58,Low
+Conservative,852,53,Low
+Conservative,853,65,Low
+Conservative,854,62,Low
+Conservative,855,69,Low
+Conservative,856,83,Low
+Conservative,857,92,Low
+Conservative,858,97,Low
+Conservative,859,56,Low
+Conservative,860,66,Low
+Conservative,861,71,Low
+Conservative,862,72,Low
+Conservative,863,85,Low
+Conservative,864,80,Low
+Conservative,865,108,Low
+Conservative,866,87,Low
+Conservative,867,52,Low
+Conservative,868,89,Low
+Conservative,869,64,Low
+Conservative,870,66,Low
+Conservative,871,95,Low
+Conservative,872,68,Low
+Conservative,873,70,Low
+Conservative,874,54,Low
+Conservative,875,66,Low
+Conservative,876,107,Low
+Conservative,877,69,Low
+Conservative,878,52,Low
+Conservative,879,66,Low
+Conservative,880,77,Low
+Conservative,881,55,Low
+Conservative,882,91,Low
+Conservative,883,48,Low
+Conservative,884,74,Low
+Conservative,885,50,Low
+Conservative,886,54,Low
+Conservative,887,99,Low
+Conservative,888,65,Low
+Conservative,889,69,Low
+Conservative,890,65,Low
+Conservative,891,47,Low
+Conservative,892,63,Low
+Conservative,893,74,Low
+Conservative,894,78,Low
+Conservative,895,75,Low
+Conservative,896,58,Low
+Conservative,897,66,Low
+Conservative,898,40,Low
+Conservative,899,55,Low
+Conservative,900,72,Low
+Conservative,901,84,Low
+Conservative,902,81,Low
+Conservative,903,85,Low
+Conservative,904,69,Low
+Conservative,905,69,Low
+Conservative,906,74,Low
+Conservative,907,67,Low
+Conservative,908,52,Low
+Conservative,909,52,Low
+Conservative,910,77,Low
+Conservative,911,72,Low
+Conservative,912,68,Low
+Conservative,913,61,Low
+Conservative,914,48,Low
+Conservative,915,81,Low
+Conservative,916,80,Low
+Conservative,917,47,Low
+Conservative,918,61,Low
+Conservative,919,47,Low
+Conservative,920,72,Low
+Conservative,921,55,Low
+Conservative,922,74,Low
+Conservative,923,70,Low
+Conservative,924,54,Low
+Conservative,925,65,Low
+Conservative,926,68,Low
+Conservative,927,65,Low
+Conservative,928,74,Low
+Conservative,929,66,Low
+Conservative,930,78,Low
+Conservative,931,56,Low
+Conservative,932,70,Low
+Conservative,933,64,Low
+Conservative,934,68,Low
+Conservative,935,66,Low
+Conservative,936,45,Low
+Conservative,937,55,Low
+Conservative,938,88,Low
+Conservative,939,69,Low
+Conservative,940,56,Low
+Conservative,941,79,Low
+Conservative,942,53,Low
+Conservative,943,63,Low
+Conservative,944,75,Low
+Conservative,945,83,Low
+Conservative,946,73,Low
+Conservative,947,70,Low
+Conservative,948,88,Low
+Conservative,949,74,Low
+Conservative,950,74,Low
+Conservative,951,66,Low
+Conservative,952,56,Low
+Conservative,953,53,Low
+Conservative,954,62,Low
+Conservative,955,80,Low
+Conservative,956,77,Low
+Conservative,957,60,Low
+Conservative,958,64,Low
+Conservative,959,70,Low
+Conservative,960,73,Low
+Conservative,961,66,Low
+Conservative,962,46,Low
+Conservative,963,79,Low
+Conservative,964,77,Low
+Conservative,965,95,Low
+Conservative,966,82,Low
+Conservative,967,78,Low
+Conservative,968,63,Low
+Conservative,969,64,Low
+Conservative,970,65,Low
+Conservative,971,64,Low
+Conservative,972,47,Low
+Conservative,973,64,Low
+Conservative,974,63,Low
+Conservative,975,54,Low
+Conservative,976,46,Low
+Conservative,977,52,Low
+Conservative,978,89,Low
+Conservative,979,61,Low
+Conservative,980,81,Low
+Conservative,981,70,Low
+Conservative,982,55,Low
+Conservative,983,43,Low
+Conservative,984,51,Low
+Conservative,985,57,Low
+Conservative,986,70,Low
+Conservative,987,66,Low
+Conservative,988,63,Low
+Conservative,989,52,Low
+Conservative,990,62,Low
+Conservative,991,68,Low
+Conservative,992,61,Low
+Conservative,993,61,Low
+Conservative,994,60,Low
+Conservative,995,60,Low
+Conservative,996,63,Low
+Conservative,997,94,Low
+Conservative,998,61,Low
+Conservative,999,69,Low
+Conservative,1000,73,Low
+Balanced,1,351,High
+Balanced,2,484,Low
+Balanced,3,368,Low
+Balanced,4,306,High
+Balanced,5,211,High
+Balanced,6,76,Low
+Balanced,7,323,Low
+Balanced,8,2638,High
+Balanced,9,352,Low
+Balanced,10,498,High
+Balanced,11,616,High
+Balanced,12,674,Low
+Balanced,13,507,High
+Balanced,14,313,High
+Balanced,15,680,High
+Balanced,16,2489,Low
+Balanced,17,554,High
+Balanced,18,853,Low
+Balanced,19,479,High
+Balanced,20,1143,High
+Balanced,21,105,Low
+Balanced,22,1169,High
+Balanced,23,272,High
+Balanced,24,193,High
+Balanced,25,425,Low
+Balanced,26,276,High
+Balanced,27,910,High
+Balanced,28,281,High
+Balanced,29,185,High
+Balanced,30,356,High
+Balanced,31,2067,High
+Balanced,32,791,Low
+Balanced,33,293,High
+Balanced,34,628,High
+Balanced,35,548,Low
+Balanced,36,605,High
+Balanced,37,133,High
+Balanced,38,341,High
+Balanced,39,508,Low
+Balanced,40,819,Low
+Balanced,41,350,Low
+Balanced,42,195,High
+Balanced,43,76,Low
+Balanced,44,1031,Low
+Balanced,45,301,High
+Balanced,46,611,High
+Balanced,47,149,Low
+Balanced,48,1370,High
+Balanced,49,455,High
+Balanced,50,688,High
+Balanced,51,513,High
+Balanced,52,93,Low
+Balanced,53,359,High
+Balanced,54,250,Low
+Balanced,55,538,High
+Balanced,56,406,High
+Balanced,57,948,High
+Balanced,58,453,High
+Balanced,59,207,High
+Balanced,60,572,Low
+Balanced,61,431,High
+Balanced,62,472,High
+Balanced,63,137,Low
+Balanced,64,1294,Low
+Balanced,65,137,High
+Balanced,66,327,Low
+Balanced,67,937,High
+Balanced,68,359,High
+Balanced,69,248,High
+Balanced,70,541,Low
+Balanced,71,1101,Low
+Balanced,72,404,Low
+Balanced,73,715,High
+Balanced,74,2298,High
+Balanced,75,1307,High
+Balanced,76,1850,High
+Balanced,77,1084,High
+Balanced,78,93,Low
+Balanced,79,925,High
+Balanced,80,291,High
+Balanced,81,211,Low
+Balanced,82,756,High
+Balanced,83,562,High
+Balanced,84,513,High
+Balanced,85,97,Low
+Balanced,86,2439,High
+Balanced,87,3484,High
+Balanced,88,631,Low
+Balanced,89,900,High
+Balanced,90,926,High
+Balanced,91,312,High
+Balanced,92,1123,High
+Balanced,93,191,High
+Balanced,94,733,Low
+Balanced,95,274,High
+Balanced,96,129,High
+Balanced,97,149,High
+Balanced,98,129,High
+Balanced,99,586,High
+Balanced,100,2537,High
+Balanced,101,267,Low
+Balanced,102,369,High
+Balanced,103,658,Low
+Balanced,104,849,High
+Balanced,105,115,Low
+Balanced,106,998,High
+Balanced,107,824,High
+Balanced,108,592,High
+Balanced,109,627,High
+Balanced,110,955,High
+Balanced,111,1991,High
+Balanced,112,280,High
+Balanced,113,635,High
+Balanced,114,192,High
+Balanced,115,858,Low
+Balanced,116,626,High
+Balanced,117,436,High
+Balanced,118,294,High
+Balanced,119,347,High
+Balanced,120,720,High
+Balanced,121,307,High
+Balanced,122,757,High
+Balanced,123,1355,High
+Balanced,124,202,High
+Balanced,125,899,High
+Balanced,126,206,Low
+Balanced,127,778,Low
+Balanced,128,279,High
+Balanced,129,190,High
+Balanced,130,427,High
+Balanced,131,825,High
+Balanced,132,384,High
+Balanced,133,279,Low
+Balanced,134,530,High
+Balanced,135,625,High
+Balanced,136,813,High
+Balanced,137,238,High
+Balanced,138,510,High
+Balanced,139,172,High
+Balanced,140,610,High
+Balanced,141,1139,Low
+Balanced,142,548,High
+Balanced,143,452,Low
+Balanced,144,1282,High
+Balanced,145,609,High
+Balanced,146,826,High
+Balanced,147,235,High
+Balanced,148,423,High
+Balanced,149,200,Low
+Balanced,150,153,High
+Balanced,151,113,Low
+Balanced,152,289,High
+Balanced,153,165,Low
+Balanced,154,1938,Low
+Balanced,155,408,Low
+Balanced,156,1060,High
+Balanced,157,776,High
+Balanced,158,988,High
+Balanced,159,1420,High
+Balanced,160,990,Low
+Balanced,161,932,Low
+Balanced,162,363,High
+Balanced,163,494,High
+Balanced,164,417,High
+Balanced,165,456,High
+Balanced,166,87,High
+Balanced,167,947,High
+Balanced,168,595,High
+Balanced,169,389,High
+Balanced,170,850,High
+Balanced,171,230,High
+Balanced,172,616,High
+Balanced,173,187,High
+Balanced,174,1118,Low
+Balanced,175,1135,Low
+Balanced,176,274,High
+Balanced,177,963,High
+Balanced,178,418,Low
+Balanced,179,503,High
+Balanced,180,93,High
+Balanced,181,492,High
+Balanced,182,2114,Low
+Balanced,183,486,High
+Balanced,184,106,High
+Balanced,185,352,Low
+Balanced,186,314,High
+Balanced,187,208,High
+Balanced,188,1183,Low
+Balanced,189,246,High
+Balanced,190,454,High
+Balanced,191,1186,Low
+Balanced,192,914,High
+Balanced,193,179,Low
+Balanced,194,726,Low
+Balanced,195,472,Low
+Balanced,196,244,High
+Balanced,197,606,High
+Balanced,198,387,Low
+Balanced,199,147,High
+Balanced,200,864,Low
+Balanced,201,234,Low
+Balanced,202,304,High
+Balanced,203,235,High
+Balanced,204,1055,Low
+Balanced,205,1163,High
+Balanced,206,297,Low
+Balanced,207,342,High
+Balanced,208,442,High
+Balanced,209,595,Low
+Balanced,210,408,High
+Balanced,211,966,High
+Balanced,212,583,High
+Balanced,213,475,High
+Balanced,214,1839,High
+Balanced,215,1961,Low
+Balanced,216,371,High
+Balanced,217,242,High
+Balanced,218,1040,High
+Balanced,219,773,High
+Balanced,220,135,High
+Balanced,221,345,Low
+Balanced,222,213,High
+Balanced,223,440,Low
+Balanced,224,1687,High
+Balanced,225,1022,High
+Balanced,226,510,High
+Balanced,227,724,High
+Balanced,228,248,High
+Balanced,229,877,Low
+Balanced,230,1334,High
+Balanced,231,257,High
+Balanced,232,1331,High
+Balanced,233,1058,High
+Balanced,234,1309,High
+Balanced,235,859,High
+Balanced,236,1114,High
+Balanced,237,635,High
+Balanced,238,436,Low
+Balanced,239,499,Low
+Balanced,240,1143,High
+Balanced,241,1002,Low
+Balanced,242,429,High
+Balanced,243,268,Low
+Balanced,244,3517,High
+Balanced,245,1377,High
+Balanced,246,215,High
+Balanced,247,353,Low
+Balanced,248,528,High
+Balanced,249,562,High
+Balanced,250,132,Low
+Balanced,251,229,Low
+Balanced,252,124,High
+Balanced,253,219,Low
+Balanced,254,470,High
+Balanced,255,226,High
+Balanced,256,644,Low
+Balanced,257,440,High
+Balanced,258,1954,High
+Balanced,259,1150,High
+Balanced,260,268,High
+Balanced,261,267,Low
+Balanced,262,1658,Low
+Balanced,263,513,High
+Balanced,264,173,Low
+Balanced,265,262,Low
+Balanced,266,109,Low
+Balanced,267,492,High
+Balanced,268,361,High
+Balanced,269,1178,High
+Balanced,270,110,Low
+Balanced,271,317,High
+Balanced,272,562,High
+Balanced,273,200,Low
+Balanced,274,1315,High
+Balanced,275,1003,High
+Balanced,276,185,High
+Balanced,277,403,High
+Balanced,278,111,High
+Balanced,279,282,High
+Balanced,280,282,Low
+Balanced,281,855,Low
+Balanced,282,766,High
+Balanced,283,195,High
+Balanced,284,841,High
+Balanced,285,350,Low
+Balanced,286,724,Low
+Balanced,287,1408,Low
+Balanced,288,145,High
+Balanced,289,243,Low
+Balanced,290,335,Low
+Balanced,291,295,High
+Balanced,292,737,High
+Balanced,293,749,Low
+Balanced,294,169,High
+Balanced,295,1190,High
+Balanced,296,470,Low
+Balanced,297,489,Low
+Balanced,298,342,High
+Balanced,299,645,High
+Balanced,300,930,High
+Balanced,301,719,High
+Balanced,302,969,High
+Balanced,303,147,High
+Balanced,304,388,High
+Balanced,305,693,High
+Balanced,306,1049,High
+Balanced,307,470,High
+Balanced,308,616,High
+Balanced,309,654,High
+Balanced,310,491,Low
+Balanced,311,537,High
+Balanced,312,686,High
+Balanced,313,79,Low
+Balanced,314,1881,Low
+Balanced,315,1083,Low
+Balanced,316,1211,Low
+Balanced,317,404,High
+Balanced,318,1159,High
+Balanced,319,523,Low
+Balanced,320,219,Low
+Balanced,321,619,Low
+Balanced,322,282,High
+Balanced,323,649,High
+Balanced,324,669,High
+Balanced,325,219,Low
+Balanced,326,895,Low
+Balanced,327,177,High
+Balanced,328,812,High
+Balanced,329,69,High
+Balanced,330,734,High
+Balanced,331,575,High
+Balanced,332,1293,High
+Balanced,333,436,High
+Balanced,334,854,High
+Balanced,335,595,High
+Balanced,336,678,Low
+Balanced,337,292,Low
+Balanced,338,1170,High
+Balanced,339,322,High
+Balanced,340,460,Low
+Balanced,341,723,Low
+Balanced,342,637,Low
+Balanced,343,710,Low
+Balanced,344,650,High
+Balanced,345,271,High
+Balanced,346,711,High
+Balanced,347,86,High
+Balanced,348,1255,High
+Balanced,349,262,Low
+Balanced,350,894,Low
+Balanced,351,743,Low
+Balanced,352,222,High
+Balanced,353,520,High
+Balanced,354,389,High
+Balanced,355,928,High
+Balanced,356,280,High
+Balanced,357,484,High
+Balanced,358,315,High
+Balanced,359,336,Low
+Balanced,360,415,High
+Balanced,361,608,Low
+Balanced,362,116,High
+Balanced,363,213,High
+Balanced,364,823,High
+Balanced,365,1755,High
+Balanced,366,1627,High
+Balanced,367,175,High
+Balanced,368,271,High
+Balanced,369,1055,Low
+Balanced,370,1065,High
+Balanced,371,1010,High
+Balanced,372,370,High
+Balanced,373,179,High
+Balanced,374,75,High
+Balanced,375,1650,High
+Balanced,376,326,Low
+Balanced,377,404,High
+Balanced,378,231,Low
+Balanced,379,230,High
+Balanced,380,417,High
+Balanced,381,869,Low
+Balanced,382,233,High
+Balanced,383,1373,High
+Balanced,384,1106,Low
+Balanced,385,125,High
+Balanced,386,136,Low
+Balanced,387,205,High
+Balanced,388,1472,Low
+Balanced,389,161,High
+Balanced,390,597,High
+Balanced,391,927,Low
+Balanced,392,1929,Low
+Balanced,393,174,High
+Balanced,394,520,High
+Balanced,395,506,High
+Balanced,396,262,High
+Balanced,397,1983,Low
+Balanced,398,374,High
+Balanced,399,335,High
+Balanced,400,432,Low
+Balanced,401,256,Low
+Balanced,402,144,Low
+Balanced,403,411,High
+Balanced,404,138,High
+Balanced,405,1036,High
+Balanced,406,1132,High
+Balanced,407,686,Low
+Balanced,408,1612,High
+Balanced,409,1634,High
+Balanced,410,801,High
+Balanced,411,226,High
+Balanced,412,871,High
+Balanced,413,526,High
+Balanced,414,1198,High
+Balanced,415,875,Low
+Balanced,416,217,High
+Balanced,417,260,High
+Balanced,418,1306,High
+Balanced,419,176,High
+Balanced,420,171,High
+Balanced,421,310,Low
+Balanced,422,1839,High
+Balanced,423,554,Low
+Balanced,424,480,Low
+Balanced,425,282,High
+Balanced,426,432,Low
+Balanced,427,94,High
+Balanced,428,314,Low
+Balanced,429,219,High
+Balanced,430,691,High
+Balanced,431,923,High
+Balanced,432,547,High
+Balanced,433,172,High
+Balanced,434,272,High
+Balanced,435,102,High
+Balanced,436,132,High
+Balanced,437,209,High
+Balanced,438,94,High
+Balanced,439,99,High
+Balanced,440,523,High
+Balanced,441,487,Low
+Balanced,442,443,Low
+Balanced,443,804,High
+Balanced,444,249,Low
+Balanced,445,449,Low
+Balanced,446,291,Low
+Balanced,447,469,High
+Balanced,448,845,High
+Balanced,449,451,Low
+Balanced,450,806,Low
+Balanced,451,437,High
+Balanced,452,197,High
+Balanced,453,300,High
+Balanced,454,402,Low
+Balanced,455,351,High
+Balanced,456,110,High
+Balanced,457,306,High
+Balanced,458,509,Low
+Balanced,459,864,High
+Balanced,460,1481,Low
+Balanced,461,1013,Low
+Balanced,462,590,High
+Balanced,463,728,High
+Balanced,464,978,Low
+Balanced,465,1106,Low
+Balanced,466,474,High
+Balanced,467,942,Low
+Balanced,468,508,High
+Balanced,469,658,Low
+Balanced,470,2063,High
+Balanced,471,698,High
+Balanced,472,456,High
+Balanced,473,998,High
+Balanced,474,271,High
+Balanced,475,1075,High
+Balanced,476,1381,Low
+Balanced,477,597,Low
+Balanced,478,366,High
+Balanced,479,688,High
+Balanced,480,278,High
+Balanced,481,125,Low
+Balanced,482,1392,High
+Balanced,483,511,Low
+Balanced,484,200,High
+Balanced,485,293,High
+Balanced,486,629,High
+Balanced,487,162,High
+Balanced,488,158,High
+Balanced,489,1059,High
+Balanced,490,442,Low
+Balanced,491,196,Low
+Balanced,492,475,Low
+Balanced,493,1161,Low
+Balanced,494,300,High
+Balanced,495,1651,Low
+Balanced,496,743,Low
+Balanced,497,676,High
+Balanced,498,338,High
+Balanced,499,443,Low
+Balanced,500,854,High
+Balanced,501,939,High
+Balanced,502,571,High
+Balanced,503,122,High
+Balanced,504,240,Low
+Balanced,505,332,High
+Balanced,506,549,Low
+Balanced,507,165,High
+Balanced,508,155,Low
+Balanced,509,189,High
+Balanced,510,183,High
+Balanced,511,441,High
+Balanced,512,244,High
+Balanced,513,341,High
+Balanced,514,663,High
+Balanced,515,254,Low
+Balanced,516,910,Low
+Balanced,517,245,Low
+Balanced,518,443,Low
+Balanced,519,257,Low
+Balanced,520,137,High
+Balanced,521,821,Low
+Balanced,522,189,Low
+Balanced,523,143,High
+Balanced,524,247,High
+Balanced,525,699,Low
+Balanced,526,267,High
+Balanced,527,123,High
+Balanced,528,394,High
+Balanced,529,496,Low
+Balanced,530,505,High
+Balanced,531,522,Low
+Balanced,532,932,High
+Balanced,533,1397,High
+Balanced,534,82,High
+Balanced,535,180,High
+Balanced,536,450,Low
+Balanced,537,315,Low
+Balanced,538,169,Low
+Balanced,539,1074,Low
+Balanced,540,1155,Low
+Balanced,541,1356,Low
+Balanced,542,463,High
+Balanced,543,256,High
+Balanced,544,1420,High
+Balanced,545,1276,Low
+Balanced,546,220,High
+Balanced,547,1097,High
+Balanced,548,550,Low
+Balanced,549,455,Low
+Balanced,550,991,High
+Balanced,551,146,High
+Balanced,552,630,High
+Balanced,553,297,High
+Balanced,554,1207,High
+Balanced,555,138,Low
+Balanced,556,768,High
+Balanced,557,854,High
+Balanced,558,280,High
+Balanced,559,65,Low
+Balanced,560,1057,High
+Balanced,561,297,High
+Balanced,562,671,High
+Balanced,563,612,Low
+Balanced,564,223,Low
+Balanced,565,389,Low
+Balanced,566,1483,High
+Balanced,567,757,Low
+Balanced,568,221,High
+Balanced,569,957,High
+Balanced,570,354,High
+Balanced,571,146,Low
+Balanced,572,340,High
+Balanced,573,752,High
+Balanced,574,404,High
+Balanced,575,1749,High
+Balanced,576,797,High
+Balanced,577,1604,High
+Balanced,578,129,High
+Balanced,579,408,High
+Balanced,580,363,High
+Balanced,581,289,Low
+Balanced,582,443,High
+Balanced,583,178,High
+Balanced,584,704,High
+Balanced,585,1228,Low
+Balanced,586,1428,Low
+Balanced,587,487,High
+Balanced,588,537,High
+Balanced,589,537,Low
+Balanced,590,788,Low
+Balanced,591,179,High
+Balanced,592,1404,High
+Balanced,593,1362,Low
+Balanced,594,170,High
+Balanced,595,356,High
+Balanced,596,259,High
+Balanced,597,284,High
+Balanced,598,328,High
+Balanced,599,1708,Low
+Balanced,600,236,High
+Balanced,601,452,High
+Balanced,602,439,Low
+Balanced,603,313,High
+Balanced,604,318,High
+Balanced,605,273,Low
+Balanced,606,343,Low
+Balanced,607,698,High
+Balanced,608,429,Low
+Balanced,609,285,High
+Balanced,610,106,High
+Balanced,611,268,Low
+Balanced,612,202,High
+Balanced,613,327,High
+Balanced,614,634,High
+Balanced,615,1601,High
+Balanced,616,1961,High
+Balanced,617,997,High
+Balanced,618,660,High
+Balanced,619,138,High
+Balanced,620,850,Low
+Balanced,621,549,Low
+Balanced,622,271,High
+Balanced,623,1144,High
+Balanced,624,696,High
+Balanced,625,245,High
+Balanced,626,505,Low
+Balanced,627,627,High
+Balanced,628,744,High
+Balanced,629,1433,High
+Balanced,630,145,Low
+Balanced,631,335,High
+Balanced,632,931,High
+Balanced,633,876,Low
+Balanced,634,264,Low
+Balanced,635,318,High
+Balanced,636,396,High
+Balanced,637,317,High
+Balanced,638,701,High
+Balanced,639,447,High
+Balanced,640,1282,Low
+Balanced,641,447,High
+Balanced,642,2375,High
+Balanced,643,406,Low
+Balanced,644,493,High
+Balanced,645,404,High
+Balanced,646,787,High
+Balanced,647,1209,High
+Balanced,648,525,Low
+Balanced,649,187,High
+Balanced,650,129,High
+Balanced,651,297,High
+Balanced,652,1004,High
+Balanced,653,263,High
+Balanced,654,259,Low
+Balanced,655,973,High
+Balanced,656,211,High
+Balanced,657,741,High
+Balanced,658,1022,High
+Balanced,659,1785,Low
+Balanced,660,1426,Low
+Balanced,661,845,High
+Balanced,662,139,High
+Balanced,663,153,High
+Balanced,664,1969,High
+Balanced,665,562,High
+Balanced,666,231,Low
+Balanced,667,220,High
+Balanced,668,520,Low
+Balanced,669,2749,Low
+Balanced,670,479,Low
+Balanced,671,184,High
+Balanced,672,155,Low
+Balanced,673,338,High
+Balanced,674,510,Low
+Balanced,675,196,High
+Balanced,676,447,Low
+Balanced,677,742,High
+Balanced,678,751,Low
+Balanced,679,394,High
+Balanced,680,162,Low
+Balanced,681,795,Low
+Balanced,682,901,High
+Balanced,683,407,Low
+Balanced,684,63,High
+Balanced,685,796,High
+Balanced,686,669,High
+Balanced,687,340,Low
+Balanced,688,720,High
+Balanced,689,236,High
+Balanced,690,187,Low
+Balanced,691,843,High
+Balanced,692,254,High
+Balanced,693,1311,Low
+Balanced,694,548,High
+Balanced,695,114,Low
+Balanced,696,502,High
+Balanced,697,1243,Low
+Balanced,698,895,High
+Balanced,699,459,High
+Balanced,700,101,High
+Balanced,701,492,Low
+Balanced,702,164,High
+Balanced,703,563,High
+Balanced,704,1708,High
+Balanced,705,458,High
+Balanced,706,2010,High
+Balanced,707,2516,High
+Balanced,708,707,High
+Balanced,709,241,Low
+Balanced,710,527,High
+Balanced,711,145,Low
+Balanced,712,1083,High
+Balanced,713,142,Low
+Balanced,714,352,High
+Balanced,715,375,High
+Balanced,716,349,High
+Balanced,717,772,Low
+Balanced,718,1427,Low
+Balanced,719,1483,Low
+Balanced,720,282,High
+Balanced,721,1059,High
+Balanced,722,300,High
+Balanced,723,249,Low
+Balanced,724,223,Low
+Balanced,725,1270,High
+Balanced,726,82,High
+Balanced,727,387,Low
+Balanced,728,252,High
+Balanced,729,826,Low
+Balanced,730,424,High
+Balanced,731,327,High
+Balanced,732,368,Low
+Balanced,733,357,Low
+Balanced,734,275,High
+Balanced,735,420,High
+Balanced,736,2398,High
+Balanced,737,232,Low
+Balanced,738,259,High
+Balanced,739,306,High
+Balanced,740,114,High
+Balanced,741,467,Low
+Balanced,742,214,High
+Balanced,743,2156,High
+Balanced,744,682,High
+Balanced,745,436,High
+Balanced,746,956,High
+Balanced,747,476,High
+Balanced,748,868,High
+Balanced,749,201,High
+Balanced,750,306,High
+Balanced,751,270,High
+Balanced,752,853,Low
+Balanced,753,207,High
+Balanced,754,1999,High
+Balanced,755,159,High
+Balanced,756,445,High
+Balanced,757,912,High
+Balanced,758,670,High
+Balanced,759,306,Low
+Balanced,760,523,High
+Balanced,761,1648,High
+Balanced,762,129,High
+Balanced,763,331,High
+Balanced,764,104,High
+Balanced,765,490,High
+Balanced,766,596,High
+Balanced,767,1440,Low
+Balanced,768,331,High
+Balanced,769,374,High
+Balanced,770,581,Low
+Balanced,771,307,High
+Balanced,772,190,High
+Balanced,773,462,High
+Balanced,774,738,Low
+Balanced,775,313,High
+Balanced,776,628,High
+Balanced,777,1915,Low
+Balanced,778,551,High
+Balanced,779,377,Low
+Balanced,780,846,High
+Balanced,781,347,Low
+Balanced,782,369,High
+Balanced,783,1286,High
+Balanced,784,261,High
+Balanced,785,294,High
+Balanced,786,504,High
+Balanced,787,584,High
+Balanced,788,1756,High
+Balanced,789,621,High
+Balanced,790,1085,High
+Balanced,791,831,High
+Balanced,792,505,High
+Balanced,793,595,High
+Balanced,794,737,Low
+Balanced,795,695,Low
+Balanced,796,225,High
+Balanced,797,342,High
+Balanced,798,313,High
+Balanced,799,741,Low
+Balanced,800,829,High
+Balanced,801,1320,Low
+Balanced,802,307,Low
+Balanced,803,229,High
+Balanced,804,594,High
+Balanced,805,878,High
+Balanced,806,923,High
+Balanced,807,802,High
+Balanced,808,244,High
+Balanced,809,531,High
+Balanced,810,332,High
+Balanced,811,72,High
+Balanced,812,753,High
+Balanced,813,853,High
+Balanced,814,136,Low
+Balanced,815,284,High
+Balanced,816,525,Low
+Balanced,817,1563,High
+Balanced,818,497,High
+Balanced,819,819,High
+Balanced,820,692,High
+Balanced,821,566,High
+Balanced,822,1193,High
+Balanced,823,904,High
+Balanced,824,321,Low
+Balanced,825,219,High
+Balanced,826,439,Low
+Balanced,827,138,High
+Balanced,828,116,Low
+Balanced,829,609,High
+Balanced,830,420,Low
+Balanced,831,261,High
+Balanced,832,394,High
+Balanced,833,206,High
+Balanced,834,183,Low
+Balanced,835,218,Low
+Balanced,836,219,High
+Balanced,837,230,High
+Balanced,838,968,High
+Balanced,839,372,High
+Balanced,840,295,Low
+Balanced,841,562,High
+Balanced,842,332,Low
+Balanced,843,819,High
+Balanced,844,142,Low
+Balanced,845,754,High
+Balanced,846,826,Low
+Balanced,847,284,High
+Balanced,848,576,High
+Balanced,849,138,Low
+Balanced,850,367,High
+Balanced,851,666,Low
+Balanced,852,613,High
+Balanced,853,307,High
+Balanced,854,714,High
+Balanced,855,385,High
+Balanced,856,156,Low
+Balanced,857,466,High
+Balanced,858,316,High
+Balanced,859,108,Low
+Balanced,860,380,High
+Balanced,861,417,High
+Balanced,862,2456,Low
+Balanced,863,187,High
+Balanced,864,81,High
+Balanced,865,1402,High
+Balanced,866,258,High
+Balanced,867,1145,High
+Balanced,868,508,High
+Balanced,869,123,Low
+Balanced,870,564,High
+Balanced,871,503,High
+Balanced,872,1445,High
+Balanced,873,303,High
+Balanced,874,480,High
+Balanced,875,429,High
+Balanced,876,909,High
+Balanced,877,614,Low
+Balanced,878,150,Low
+Balanced,879,326,High
+Balanced,880,342,High
+Balanced,881,1828,High
+Balanced,882,869,Low
+Balanced,883,163,High
+Balanced,884,957,Low
+Balanced,885,262,Low
+Balanced,886,608,Low
+Balanced,887,807,High
+Balanced,888,372,High
+Balanced,889,280,High
+Balanced,890,379,Low
+Balanced,891,1587,High
+Balanced,892,136,High
+Balanced,893,1279,High
+Balanced,894,446,High
+Balanced,895,1398,Low
+Balanced,896,346,High
+Balanced,897,672,High
+Balanced,898,108,High
+Balanced,899,173,High
+Balanced,900,94,High
+Balanced,901,1202,High
+Balanced,902,619,High
+Balanced,903,1187,High
+Balanced,904,673,High
+Balanced,905,330,High
+Balanced,906,908,High
+Balanced,907,148,High
+Balanced,908,996,Low
+Balanced,909,182,High
+Balanced,910,126,High
+Balanced,911,619,High
+Balanced,912,1066,High
+Balanced,913,1155,High
+Balanced,914,484,Low
+Balanced,915,469,Low
+Balanced,916,249,Low
+Balanced,917,78,Low
+Balanced,918,3020,High
+Balanced,919,342,High
+Balanced,920,627,High
+Balanced,921,1099,High
+Balanced,922,951,High
+Balanced,923,1268,High
+Balanced,924,658,Low
+Balanced,925,686,High
+Balanced,926,1285,High
+Balanced,927,1091,High
+Balanced,928,455,Low
+Balanced,929,684,High
+Balanced,930,1600,High
+Balanced,931,259,High
+Balanced,932,466,Low
+Balanced,933,1532,High
+Balanced,934,315,High
+Balanced,935,166,Low
+Balanced,936,117,High
+Balanced,937,552,High
+Balanced,938,204,High
+Balanced,939,926,Low
+Balanced,940,269,High
+Balanced,941,1163,Low
+Balanced,942,351,Low
+Balanced,943,922,High
+Balanced,944,511,High
+Balanced,945,505,Low
+Balanced,946,163,Low
+Balanced,947,307,Low
+Balanced,948,756,Low
+Balanced,949,694,Low
+Balanced,950,334,High
+Balanced,951,169,Low
+Balanced,952,164,Low
+Balanced,953,561,Low
+Balanced,954,1161,High
+Balanced,955,88,High
+Balanced,956,876,High
+Balanced,957,311,High
+Balanced,958,763,High
+Balanced,959,173,High
+Balanced,960,272,High
+Balanced,961,252,High
+Balanced,962,365,Low
+Balanced,963,781,High
+Balanced,964,402,Low
+Balanced,965,587,High
+Balanced,966,1192,High
+Balanced,967,295,High
+Balanced,968,636,High
+Balanced,969,619,High
+Balanced,970,630,High
+Balanced,971,771,High
+Balanced,972,260,High
+Balanced,973,626,High
+Balanced,974,429,High
+Balanced,975,1619,High
+Balanced,976,835,High
+Balanced,977,318,Low
+Balanced,978,80,High
+Balanced,979,48,High
+Balanced,980,655,High
+Balanced,981,837,High
+Balanced,982,1342,High
+Balanced,983,828,Low
+Balanced,984,477,High
+Balanced,985,311,High
+Balanced,986,378,High
+Balanced,987,493,High
+Balanced,988,362,High
+Balanced,989,1179,Low
+Balanced,990,288,High
+Balanced,991,139,High
+Balanced,992,258,Low
+Balanced,993,1368,High
+Balanced,994,536,High
+Balanced,995,2092,High
+Balanced,996,557,High
+Balanced,997,1764,High
+Balanced,998,474,Low
+Balanced,999,136,High
+Balanced,1000,439,Low
+Growth,1,29,High
+Growth,2,74,High
+Growth,3,52,High
+Growth,4,60,High
+Growth,5,38,High
+Growth,6,87,High
+Growth,7,43,High
+Growth,8,29,High
+Growth,9,94,High
+Growth,10,27,High
+Growth,11,36,High
+Growth,12,101,High
+Growth,13,24,High
+Growth,14,33,High
+Growth,15,33,High
+Growth,16,63,High
+Growth,17,58,High
+Growth,18,50,High
+Growth,19,87,High
+Growth,20,58,High
+Growth,21,16,High
+Growth,22,51,High
+Growth,23,150,High
+Growth,24,27,High
+Growth,25,66,High
+Growth,26,62,High
+Growth,27,26,High
+Growth,28,58,High
+Growth,29,44,High
+Growth,30,31,High
+Growth,31,263,High
+Growth,32,53,High
+Growth,33,59,High
+Growth,34,82,High
+Growth,35,60,High
+Growth,36,93,High
+Growth,37,19,High
+Growth,38,25,High
+Growth,39,76,High
+Growth,40,29,High
+Growth,41,59,High
+Growth,42,69,High
+Growth,43,73,High
+Growth,44,46,High
+Growth,45,46,High
+Growth,46,52,High
+Growth,47,52,High
+Growth,48,42,High
+Growth,49,95,High
+Growth,50,44,High
+Growth,51,28,High
+Growth,52,24,High
+Growth,53,58,High
+Growth,54,61,High
+Growth,55,63,High
+Growth,56,30,High
+Growth,57,64,High
+Growth,58,179,High
+Growth,59,71,High
+Growth,60,37,High
+Growth,61,37,High
+Growth,62,18,High
+Growth,63,27,High
+Growth,64,64,High
+Growth,65,71,High
+Growth,66,60,High
+Growth,67,70,High
+Growth,68,36,High
+Growth,69,52,High
+Growth,70,95,High
+Growth,71,85,High
+Growth,72,28,High
+Growth,73,24,High
+Growth,74,33,High
+Growth,75,110,High
+Growth,76,35,High
+Growth,77,39,High
+Growth,78,42,High
+Growth,79,46,High
+Growth,80,28,High
+Growth,81,33,High
+Growth,82,41,High
+Growth,83,40,High
+Growth,84,46,High
+Growth,85,168,High
+Growth,86,134,High
+Growth,87,36,High
+Growth,88,36,High
+Growth,89,96,High
+Growth,90,81,High
+Growth,91,65,High
+Growth,92,114,High
+Growth,93,59,High
+Growth,94,32,High
+Growth,95,43,High
+Growth,96,78,High
+Growth,97,48,High
+Growth,98,121,High
+Growth,99,54,High
+Growth,100,50,High
+Growth,101,83,High
+Growth,102,90,High
+Growth,103,81,High
+Growth,104,57,High
+Growth,105,86,High
+Growth,106,45,High
+Growth,107,145,High
+Growth,108,57,High
+Growth,109,67,High
+Growth,110,90,High
+Growth,111,66,High
+Growth,112,47,High
+Growth,113,68,High
+Growth,114,41,High
+Growth,115,54,High
+Growth,116,65,High
+Growth,117,32,High
+Growth,118,109,High
+Growth,119,55,High
+Growth,120,138,High
+Growth,121,53,High
+Growth,122,54,High
+Growth,123,39,High
+Growth,124,25,High
+Growth,125,168,High
+Growth,126,62,High
+Growth,127,51,High
+Growth,128,69,High
+Growth,129,48,High
+Growth,130,56,High
+Growth,131,28,High
+Growth,132,316,High
+Growth,133,53,High
+Growth,134,50,High
+Growth,135,73,High
+Growth,136,96,High
+Growth,137,96,High
+Growth,138,107,High
+Growth,139,91,High
+Growth,140,64,High
+Growth,141,95,High
+Growth,142,25,High
+Growth,143,108,High
+Growth,144,65,High
+Growth,145,75,High
+Growth,146,35,High
+Growth,147,34,High
+Growth,148,38,High
+Growth,149,78,High
+Growth,150,31,High
+Growth,151,41,High
+Growth,152,98,High
+Growth,153,47,High
+Growth,154,123,High
+Growth,155,39,High
+Growth,156,47,High
+Growth,157,45,High
+Growth,158,77,High
+Growth,159,88,High
+Growth,160,109,High
+Growth,161,73,High
+Growth,162,35,High
+Growth,163,20,High
+Growth,164,40,High
+Growth,165,26,High
+Growth,166,40,High
+Growth,167,67,High
+Growth,168,87,Low
+Growth,169,80,High
+Growth,170,54,High
+Growth,171,71,High
+Growth,172,164,High
+Growth,173,63,High
+Growth,174,190,High
+Growth,175,251,High
+Growth,176,96,High
+Growth,177,37,High
+Growth,178,61,High
+Growth,179,84,High
+Growth,180,14,High
+Growth,181,60,High
+Growth,182,32,High
+Growth,183,67,High
+Growth,184,16,High
+Growth,185,72,High
+Growth,186,88,High
+Growth,187,89,High
+Growth,188,41,High
+Growth,189,50,High
+Growth,190,52,High
+Growth,191,56,High
+Growth,192,27,High
+Growth,193,50,High
+Growth,194,41,High
+Growth,195,123,High
+Growth,196,90,High
+Growth,197,77,High
+Growth,198,160,High
+Growth,199,95,High
+Growth,200,141,High
+Growth,201,148,High
+Growth,202,104,High
+Growth,203,20,High
+Growth,204,34,High
+Growth,205,24,High
+Growth,206,19,High
+Growth,207,44,High
+Growth,208,55,High
+Growth,209,79,High
+Growth,210,79,High
+Growth,211,65,High
+Growth,212,90,High
+Growth,213,21,High
+Growth,214,54,High
+Growth,215,167,High
+Growth,216,70,High
+Growth,217,58,High
+Growth,218,29,High
+Growth,219,167,High
+Growth,220,28,High
+Growth,221,98,High
+Growth,222,79,High
+Growth,223,48,High
+Growth,224,52,High
+Growth,225,96,High
+Growth,226,30,High
+Growth,227,49,High
+Growth,228,127,High
+Growth,229,128,High
+Growth,230,77,High
+Growth,231,134,High
+Growth,232,87,High
+Growth,233,49,High
+Growth,234,59,High
+Growth,235,18,High
+Growth,236,72,High
+Growth,237,72,High
+Growth,238,46,Low
+Growth,239,53,High
+Growth,240,158,High
+Growth,241,53,High
+Growth,242,171,High
+Growth,243,97,High
+Growth,244,41,High
+Growth,245,47,High
+Growth,246,70,High
+Growth,247,26,High
+Growth,248,85,High
+Growth,249,58,High
+Growth,250,26,High
+Growth,251,32,High
+Growth,252,82,High
+Growth,253,49,High
+Growth,254,71,High
+Growth,255,111,High
+Growth,256,133,High
+Growth,257,93,High
+Growth,258,79,High
+Growth,259,52,High
+Growth,260,80,High
+Growth,261,43,High
+Growth,262,109,High
+Growth,263,20,High
+Growth,264,44,High
+Growth,265,111,High
+Growth,266,129,High
+Growth,267,130,High
+Growth,268,49,High
+Growth,269,83,High
+Growth,270,63,High
+Growth,271,57,High
+Growth,272,73,High
+Growth,273,112,High
+Growth,274,77,High
+Growth,275,33,High
+Growth,276,58,High
+Growth,277,143,High
+Growth,278,23,High
+Growth,279,32,High
+Growth,280,159,High
+Growth,281,63,High
+Growth,282,37,High
+Growth,283,25,High
+Growth,284,54,High
+Growth,285,216,High
+Growth,286,32,High
+Growth,287,78,High
+Growth,288,26,High
+Growth,289,35,High
+Growth,290,38,High
+Growth,291,37,High
+Growth,292,61,High
+Growth,293,47,High
+Growth,294,55,High
+Growth,295,31,High
+Growth,296,29,High
+Growth,297,92,High
+Growth,298,22,High
+Growth,299,130,High
+Growth,300,25,High
+Growth,301,34,High
+Growth,302,49,High
+Growth,303,131,High
+Growth,304,162,High
+Growth,305,51,High
+Growth,306,25,High
+Growth,307,113,High
+Growth,308,92,High
+Growth,309,23,High
+Growth,310,103,High
+Growth,311,23,High
+Growth,312,80,High
+Growth,313,35,High
+Growth,314,34,High
+Growth,315,46,High
+Growth,316,56,High
+Growth,317,43,High
+Growth,318,33,High
+Growth,319,59,High
+Growth,320,204,High
+Growth,321,74,High
+Growth,322,37,High
+Growth,323,30,High
+Growth,324,64,High
+Growth,325,30,High
+Growth,326,125,High
+Growth,327,23,High
+Growth,328,37,High
+Growth,329,15,High
+Growth,330,55,High
+Growth,331,60,High
+Growth,332,60,High
+Growth,333,63,High
+Growth,334,74,High
+Growth,335,43,High
+Growth,336,44,High
+Growth,337,59,High
+Growth,338,155,High
+Growth,339,92,High
+Growth,340,73,High
+Growth,341,38,High
+Growth,342,20,High
+Growth,343,32,High
+Growth,344,67,High
+Growth,345,70,High
+Growth,346,45,High
+Growth,347,83,High
+Growth,348,24,High
+Growth,349,48,High
+Growth,350,24,High
+Growth,351,161,High
+Growth,352,19,High
+Growth,353,45,High
+Growth,354,21,High
+Growth,355,27,High
+Growth,356,114,High
+Growth,357,67,High
+Growth,358,29,High
+Growth,359,28,High
+Growth,360,45,High
+Growth,361,63,High
+Growth,362,65,High
+Growth,363,86,High
+Growth,364,154,High
+Growth,365,42,High
+Growth,366,62,High
+Growth,367,30,High
+Growth,368,50,High
+Growth,369,24,High
+Growth,370,40,High
+Growth,371,66,High
+Growth,372,65,High
+Growth,373,23,High
+Growth,374,45,High
+Growth,375,60,High
+Growth,376,32,High
+Growth,377,71,High
+Growth,378,53,High
+Growth,379,32,High
+Growth,380,42,High
+Growth,381,70,High
+Growth,382,56,High
+Growth,383,49,High
+Growth,384,50,High
+Growth,385,113,High
+Growth,386,24,High
+Growth,387,88,High
+Growth,388,25,High
+Growth,389,75,High
+Growth,390,69,High
+Growth,391,176,High
+Growth,392,157,High
+Growth,393,80,High
+Growth,394,27,High
+Growth,395,60,High
+Growth,396,94,High
+Growth,397,61,High
+Growth,398,41,High
+Growth,399,31,High
+Growth,400,35,High
+Growth,401,27,High
+Growth,402,30,High
+Growth,403,100,High
+Growth,404,90,High
+Growth,405,28,High
+Growth,406,20,High
+Growth,407,58,High
+Growth,408,41,High
+Growth,409,56,High
+Growth,410,22,High
+Growth,411,72,High
+Growth,412,89,High
+Growth,413,51,High
+Growth,414,45,High
+Growth,415,66,High
+Growth,416,152,High
+Growth,417,67,High
+Growth,418,36,High
+Growth,419,29,High
+Growth,420,31,High
+Growth,421,46,High
+Growth,422,43,High
+Growth,423,86,High
+Growth,424,32,High
+Growth,425,19,High
+Growth,426,92,High
+Growth,427,21,High
+Growth,428,59,High
+Growth,429,52,High
+Growth,430,68,High
+Growth,431,18,High
+Growth,432,28,High
+Growth,433,90,High
+Growth,434,27,High
+Growth,435,96,High
+Growth,436,51,High
+Growth,437,93,High
+Growth,438,26,High
+Growth,439,80,High
+Growth,440,71,High
+Growth,441,64,High
+Growth,442,64,High
+Growth,443,91,High
+Growth,444,68,High
+Growth,445,22,High
+Growth,446,74,High
+Growth,447,58,High
+Growth,448,142,High
+Growth,449,38,High
+Growth,450,36,High
+Growth,451,58,High
+Growth,452,54,High
+Growth,453,49,High
+Growth,454,30,High
+Growth,455,41,High
+Growth,456,54,High
+Growth,457,25,High
+Growth,458,64,High
+Growth,459,56,High
+Growth,460,45,High
+Growth,461,49,High
+Growth,462,47,High
+Growth,463,11,High
+Growth,464,76,High
+Growth,465,106,High
+Growth,466,47,High
+Growth,467,23,High
+Growth,468,40,High
+Growth,469,58,High
+Growth,470,43,High
+Growth,471,81,High
+Growth,472,76,High
+Growth,473,40,High
+Growth,474,35,High
+Growth,475,114,High
+Growth,476,43,High
+Growth,477,29,High
+Growth,478,20,High
+Growth,479,98,High
+Growth,480,80,High
+Growth,481,79,High
+Growth,482,52,High
+Growth,483,39,High
+Growth,484,87,High
+Growth,485,22,High
+Growth,486,170,High
+Growth,487,44,High
+Growth,488,49,High
+Growth,489,52,High
+Growth,490,41,High
+Growth,491,197,High
+Growth,492,72,High
+Growth,493,76,High
+Growth,494,41,High
+Growth,495,45,High
+Growth,496,44,High
+Growth,497,23,High
+Growth,498,43,High
+Growth,499,101,High
+Growth,500,24,High
+Growth,501,58,High
+Growth,502,24,High
+Growth,503,26,High
+Growth,504,181,High
+Growth,505,86,High
+Growth,506,38,High
+Growth,507,52,High
+Growth,508,69,High
+Growth,509,49,High
+Growth,510,101,High
+Growth,511,72,High
+Growth,512,157,High
+Growth,513,88,High
+Growth,514,48,High
+Growth,515,72,High
+Growth,516,41,High
+Growth,517,62,High
+Growth,518,60,High
+Growth,519,27,High
+Growth,520,57,High
+Growth,521,44,High
+Growth,522,141,High
+Growth,523,90,High
+Growth,524,37,High
+Growth,525,62,High
+Growth,526,70,High
+Growth,527,60,High
+Growth,528,44,High
+Growth,529,114,High
+Growth,530,101,High
+Growth,531,66,High
+Growth,532,44,High
+Growth,533,89,High
+Growth,534,26,High
+Growth,535,58,High
+Growth,536,75,High
+Growth,537,143,High
+Growth,538,66,High
+Growth,539,45,High
+Growth,540,56,High
+Growth,541,37,High
+Growth,542,20,High
+Growth,543,98,High
+Growth,544,89,High
+Growth,545,65,High
+Growth,546,244,High
+Growth,547,43,High
+Growth,548,96,High
+Growth,549,67,High
+Growth,550,157,High
+Growth,551,68,High
+Growth,552,65,High
+Growth,553,64,High
+Growth,554,129,High
+Growth,555,26,High
+Growth,556,31,High
+Growth,557,34,High
+Growth,558,34,High
+Growth,559,92,High
+Growth,560,42,High
+Growth,561,37,High
+Growth,562,38,High
+Growth,563,48,High
+Growth,564,38,High
+Growth,565,29,High
+Growth,566,126,High
+Growth,567,51,High
+Growth,568,53,High
+Growth,569,29,High
+Growth,570,61,High
+Growth,571,103,High
+Growth,572,47,High
+Growth,573,19,High
+Growth,574,75,High
+Growth,575,29,High
+Growth,576,61,High
+Growth,577,52,High
+Growth,578,114,High
+Growth,579,28,High
+Growth,580,132,High
+Growth,581,35,High
+Growth,582,30,High
+Growth,583,67,High
+Growth,584,32,High
+Growth,585,187,High
+Growth,586,47,High
+Growth,587,38,High
+Growth,588,54,High
+Growth,589,43,High
+Growth,590,36,High
+Growth,591,294,High
+Growth,592,59,High
+Growth,593,23,High
+Growth,594,57,High
+Growth,595,75,High
+Growth,596,87,High
+Growth,597,36,High
+Growth,598,49,High
+Growth,599,66,High
+Growth,600,28,High
+Growth,601,13,High
+Growth,602,47,High
+Growth,603,72,High
+Growth,604,43,High
+Growth,605,74,High
+Growth,606,42,High
+Growth,607,62,High
+Growth,608,81,High
+Growth,609,93,High
+Growth,610,72,High
+Growth,611,58,High
+Growth,612,21,High
+Growth,613,139,High
+Growth,614,65,High
+Growth,615,53,High
+Growth,616,48,High
+Growth,617,26,High
+Growth,618,95,High
+Growth,619,85,High
+Growth,620,23,High
+Growth,621,35,High
+Growth,622,42,High
+Growth,623,27,High
+Growth,624,40,High
+Growth,625,94,High
+Growth,626,19,High
+Growth,627,27,High
+Growth,628,47,High
+Growth,629,29,High
+Growth,630,32,High
+Growth,631,60,High
+Growth,632,17,High
+Growth,633,42,High
+Growth,634,19,High
+Growth,635,68,High
+Growth,636,60,High
+Growth,637,61,High
+Growth,638,59,High
+Growth,639,36,High
+Growth,640,117,High
+Growth,641,49,High
+Growth,642,18,High
+Growth,643,85,High
+Growth,644,113,High
+Growth,645,51,High
+Growth,646,188,High
+Growth,647,64,High
+Growth,648,41,High
+Growth,649,57,High
+Growth,650,33,High
+Growth,651,24,High
+Growth,652,42,High
+Growth,653,34,High
+Growth,654,42,High
+Growth,655,49,High
+Growth,656,92,High
+Growth,657,49,High
+Growth,658,36,High
+Growth,659,86,High
+Growth,660,49,High
+Growth,661,37,High
+Growth,662,21,High
+Growth,663,55,High
+Growth,664,20,High
+Growth,665,34,High
+Growth,666,71,High
+Growth,667,54,High
+Growth,668,56,High
+Growth,669,105,High
+Growth,670,28,High
+Growth,671,65,High
+Growth,672,93,High
+Growth,673,48,High
+Growth,674,37,High
+Growth,675,53,High
+Growth,676,42,High
+Growth,677,88,High
+Growth,678,37,High
+Growth,679,128,High
+Growth,680,94,High
+Growth,681,45,High
+Growth,682,65,High
+Growth,683,19,High
+Growth,684,67,High
+Growth,685,42,High
+Growth,686,51,High
+Growth,687,43,High
+Growth,688,113,High
+Growth,689,69,High
+Growth,690,20,High
+Growth,691,59,High
+Growth,692,34,High
+Growth,693,40,High
+Growth,694,54,High
+Growth,695,110,High
+Growth,696,78,High
+Growth,697,60,High
+Growth,698,100,High
+Growth,699,54,High
+Growth,700,12,High
+Growth,701,19,High
+Growth,702,65,High
+Growth,703,34,High
+Growth,704,73,High
+Growth,705,27,High
+Growth,706,276,High
+Growth,707,69,High
+Growth,708,55,High
+Growth,709,28,High
+Growth,710,64,High
+Growth,711,128,High
+Growth,712,37,High
+Growth,713,32,High
+Growth,714,47,High
+Growth,715,59,High
+Growth,716,58,High
+Growth,717,67,High
+Growth,718,53,High
+Growth,719,19,High
+Growth,720,193,High
+Growth,721,31,High
+Growth,722,23,High
+Growth,723,53,High
+Growth,724,24,High
+Growth,725,22,High
+Growth,726,48,High
+Growth,727,87,High
+Growth,728,28,High
+Growth,729,81,High
+Growth,730,77,High
+Growth,731,115,High
+Growth,732,109,High
+Growth,733,56,High
+Growth,734,21,High
+Growth,735,90,High
+Growth,736,38,High
+Growth,737,101,High
+Growth,738,79,High
+Growth,739,62,High
+Growth,740,54,High
+Growth,741,56,High
+Growth,742,25,High
+Growth,743,83,High
+Growth,744,55,High
+Growth,745,41,High
+Growth,746,20,High
+Growth,747,32,High
+Growth,748,31,High
+Growth,749,111,High
+Growth,750,74,High
+Growth,751,41,High
+Growth,752,35,High
+Growth,753,35,High
+Growth,754,34,High
+Growth,755,80,High
+Growth,756,62,High
+Growth,757,66,High
+Growth,758,99,High
+Growth,759,41,High
+Growth,760,66,High
+Growth,761,45,High
+Growth,762,79,High
+Growth,763,195,High
+Growth,764,74,High
+Growth,765,74,High
+Growth,766,28,High
+Growth,767,145,High
+Growth,768,20,High
+Growth,769,70,High
+Growth,770,61,High
+Growth,771,49,High
+Growth,772,94,High
+Growth,773,25,High
+Growth,774,67,High
+Growth,775,93,High
+Growth,776,145,High
+Growth,777,26,High
+Growth,778,28,High
+Growth,779,23,High
+Growth,780,52,High
+Growth,781,53,High
+Growth,782,59,High
+Growth,783,46,High
+Growth,784,25,High
+Growth,785,173,High
+Growth,786,97,High
+Growth,787,126,High
+Growth,788,135,High
+Growth,789,30,High
+Growth,790,95,High
+Growth,791,119,High
+Growth,792,72,High
+Growth,793,60,High
+Growth,794,111,High
+Growth,795,30,High
+Growth,796,57,High
+Growth,797,210,High
+Growth,798,30,High
+Growth,799,32,High
+Growth,800,42,High
+Growth,801,100,High
+Growth,802,87,High
+Growth,803,62,High
+Growth,804,23,High
+Growth,805,132,High
+Growth,806,101,High
+Growth,807,29,High
+Growth,808,52,High
+Growth,809,61,High
+Growth,810,76,High
+Growth,811,69,High
+Growth,812,84,High
+Growth,813,77,High
+Growth,814,91,High
+Growth,815,29,High
+Growth,816,65,High
+Growth,817,36,High
+Growth,818,60,High
+Growth,819,78,High
+Growth,820,52,High
+Growth,821,32,High
+Growth,822,99,High
+Growth,823,162,High
+Growth,824,76,High
+Growth,825,19,High
+Growth,826,76,High
+Growth,827,77,High
+Growth,828,142,High
+Growth,829,57,High
+Growth,830,27,High
+Growth,831,137,High
+Growth,832,22,High
+Growth,833,38,High
+Growth,834,84,High
+Growth,835,77,High
+Growth,836,67,High
+Growth,837,43,High
+Growth,838,43,High
+Growth,839,84,High
+Growth,840,53,High
+Growth,841,42,High
+Growth,842,56,High
+Growth,843,84,High
+Growth,844,27,High
+Growth,845,67,High
+Growth,846,116,High
+Growth,847,52,High
+Growth,848,78,High
+Growth,849,51,High
+Growth,850,86,High
+Growth,851,119,High
+Growth,852,18,High
+Growth,853,44,High
+Growth,854,62,High
+Growth,855,194,High
+Growth,856,67,High
+Growth,857,162,High
+Growth,858,67,High
+Growth,859,44,High
+Growth,860,24,High
+Growth,861,24,High
+Growth,862,34,High
+Growth,863,22,High
+Growth,864,49,High
+Growth,865,89,High
+Growth,866,59,High
+Growth,867,23,High
+Growth,868,64,High
+Growth,869,58,High
+Growth,870,63,High
+Growth,871,51,High
+Growth,872,44,High
+Growth,873,20,High
+Growth,874,43,High
+Growth,875,21,High
+Growth,876,100,High
+Growth,877,73,High
+Growth,878,39,High
+Growth,879,134,High
+Growth,880,56,High
+Growth,881,49,High
+Growth,882,38,High
+Growth,883,79,High
+Growth,884,29,High
+Growth,885,67,High
+Growth,886,304,High
+Growth,887,43,High
+Growth,888,39,High
+Growth,889,34,High
+Growth,890,37,High
+Growth,891,21,High
+Growth,892,29,High
+Growth,893,45,High
+Growth,894,61,High
+Growth,895,50,High
+Growth,896,45,High
+Growth,897,111,High
+Growth,898,19,High
+Growth,899,18,High
+Growth,900,41,High
+Growth,901,75,High
+Growth,902,124,High
+Growth,903,34,High
+Growth,904,34,High
+Growth,905,63,High
+Growth,906,78,High
+Growth,907,112,High
+Growth,908,127,High
+Growth,909,95,High
+Growth,910,70,High
+Growth,911,75,High
+Growth,912,68,High
+Growth,913,33,High
+Growth,914,43,High
+Growth,915,29,High
+Growth,916,20,High
+Growth,917,77,High
+Growth,918,79,High
+Growth,919,148,High
+Growth,920,68,High
+Growth,921,144,High
+Growth,922,113,High
+Growth,923,50,High
+Growth,924,47,High
+Growth,925,58,High
+Growth,926,22,High
+Growth,927,97,High
+Growth,928,35,High
+Growth,929,20,High
+Growth,930,36,High
+Growth,931,259,High
+Growth,932,14,High
+Growth,933,45,High
+Growth,934,24,High
+Growth,935,37,High
+Growth,936,22,High
+Growth,937,139,High
+Growth,938,120,High
+Growth,939,33,High
+Growth,940,156,High
+Growth,941,33,High
+Growth,942,41,High
+Growth,943,120,High
+Growth,944,56,High
+Growth,945,90,High
+Growth,946,53,High
+Growth,947,37,High
+Growth,948,56,High
+Growth,949,96,High
+Growth,950,44,High
+Growth,951,76,High
+Growth,952,89,High
+Growth,953,58,High
+Growth,954,68,High
+Growth,955,61,High
+Growth,956,46,High
+Growth,957,122,High
+Growth,958,59,High
+Growth,959,38,High
+Growth,960,42,High
+Growth,961,155,High
+Growth,962,65,High
+Growth,963,242,High
+Growth,964,171,High
+Growth,965,96,High
+Growth,966,32,High
+Growth,967,84,High
+Growth,968,26,High
+Growth,969,31,High
+Growth,970,70,High
+Growth,971,60,High
+Growth,972,79,High
+Growth,973,46,High
+Growth,974,104,High
+Growth,975,39,High
+Growth,976,27,High
+Growth,977,28,High
+Growth,978,25,High
+Growth,979,28,High
+Growth,980,78,High
+Growth,981,102,High
+Growth,982,139,High
+Growth,983,41,High
+Growth,984,146,High
+Growth,985,33,High
+Growth,986,78,High
+Growth,987,194,High
+Growth,988,73,High
+Growth,989,57,High
+Growth,990,85,High
+Growth,991,30,High
+Growth,992,58,High
+Growth,993,26,High
+Growth,994,80,High
+Growth,995,60,High
+Growth,996,96,High
+Growth,997,79,High
+Growth,998,27,High
+Growth,999,65,High
+Growth,1000,61,High
+Maximum exposure,1,21,High
+Maximum exposure,2,28,High
+Maximum exposure,3,78,High
+Maximum exposure,4,180,High
+Maximum exposure,5,22,High
+Maximum exposure,6,316,High
+Maximum exposure,7,12,High
+Maximum exposure,8,10,High
+Maximum exposure,9,27,High
+Maximum exposure,10,256,Low
+Maximum exposure,11,44,High
+Maximum exposure,12,15,High
+Maximum exposure,13,266,Low
+Maximum exposure,14,11,High
+Maximum exposure,15,16,High
+Maximum exposure,16,256,High
+Maximum exposure,17,69,High
+Maximum exposure,18,191,High
+Maximum exposure,19,230,High
+Maximum exposure,20,66,High
+Maximum exposure,21,28,High
+Maximum exposure,22,90,High
+Maximum exposure,23,41,High
+Maximum exposure,24,11,High
+Maximum exposure,25,187,High
+Maximum exposure,26,35,High
+Maximum exposure,27,37,High
+Maximum exposure,28,122,Low
+Maximum exposure,29,14,High
+Maximum exposure,30,28,High
+Maximum exposure,31,243,High
+Maximum exposure,32,96,High
+Maximum exposure,33,250,Low
+Maximum exposure,34,485,High
+Maximum exposure,35,34,High
+Maximum exposure,36,298,Low
+Maximum exposure,37,19,High
+Maximum exposure,38,46,High
+Maximum exposure,39,64,High
+Maximum exposure,40,964,Low
+Maximum exposure,41,29,High
+Maximum exposure,42,62,High
+Maximum exposure,43,530,Low
+Maximum exposure,44,23,High
+Maximum exposure,45,40,High
+Maximum exposure,46,139,Low
+Maximum exposure,47,40,High
+Maximum exposure,48,19,High
+Maximum exposure,49,36,High
+Maximum exposure,50,13,High
+Maximum exposure,51,37,High
+Maximum exposure,52,30,High
+Maximum exposure,53,158,Low
+Maximum exposure,54,38,High
+Maximum exposure,55,46,High
+Maximum exposure,56,17,High
+Maximum exposure,57,18,High
+Maximum exposure,58,19,High
+Maximum exposure,59,256,High
+Maximum exposure,60,16,High
+Maximum exposure,61,87,Low
+Maximum exposure,62,593,High
+Maximum exposure,63,114,High
+Maximum exposure,64,181,High
+Maximum exposure,65,31,High
+Maximum exposure,66,250,Low
+Maximum exposure,67,31,High
+Maximum exposure,68,22,High
+Maximum exposure,69,15,High
+Maximum exposure,70,81,High
+Maximum exposure,71,80,High
+Maximum exposure,72,21,High
+Maximum exposure,73,36,High
+Maximum exposure,74,102,Low
+Maximum exposure,75,33,High
+Maximum exposure,76,12,High
+Maximum exposure,77,18,High
+Maximum exposure,78,356,High
+Maximum exposure,79,30,High
+Maximum exposure,80,71,High
+Maximum exposure,81,216,High
+Maximum exposure,82,184,Low
+Maximum exposure,83,60,High
+Maximum exposure,84,37,High
+Maximum exposure,85,48,High
+Maximum exposure,86,12,High
+Maximum exposure,87,12,High
+Maximum exposure,88,49,High
+Maximum exposure,89,245,High
+Maximum exposure,90,299,High
+Maximum exposure,91,41,High
+Maximum exposure,92,162,High
+Maximum exposure,93,36,High
+Maximum exposure,94,220,High
+Maximum exposure,95,118,High
+Maximum exposure,96,18,High
+Maximum exposure,97,45,High
+Maximum exposure,98,25,High
+Maximum exposure,99,22,High
+Maximum exposure,100,15,High
+Maximum exposure,101,104,High
+Maximum exposure,102,41,High
+Maximum exposure,103,40,High
+Maximum exposure,104,53,High
+Maximum exposure,105,28,High
+Maximum exposure,106,31,High
+Maximum exposure,107,8,High
+Maximum exposure,108,49,High
+Maximum exposure,109,223,High
+Maximum exposure,110,29,High
+Maximum exposure,111,99,Low
+Maximum exposure,112,29,High
+Maximum exposure,113,29,High
+Maximum exposure,114,35,High
+Maximum exposure,115,174,High
+Maximum exposure,116,233,Low
+Maximum exposure,117,265,Low
+Maximum exposure,118,71,High
+Maximum exposure,119,153,High
+Maximum exposure,120,32,High
+Maximum exposure,121,51,High
+Maximum exposure,122,286,Low
+Maximum exposure,123,14,High
+Maximum exposure,124,54,High
+Maximum exposure,125,36,High
+Maximum exposure,126,11,High
+Maximum exposure,127,194,High
+Maximum exposure,128,478,Low
+Maximum exposure,129,18,High
+Maximum exposure,130,74,Low
+Maximum exposure,131,46,High
+Maximum exposure,132,48,High
+Maximum exposure,133,21,High
+Maximum exposure,134,39,High
+Maximum exposure,135,29,High
+Maximum exposure,136,79,High
+Maximum exposure,137,17,High
+Maximum exposure,138,67,High
+Maximum exposure,139,134,High
+Maximum exposure,140,80,High
+Maximum exposure,141,14,High
+Maximum exposure,142,207,High
+Maximum exposure,143,57,High
+Maximum exposure,144,16,High
+Maximum exposure,145,79,High
+Maximum exposure,146,105,High
+Maximum exposure,147,57,High
+Maximum exposure,148,122,High
+Maximum exposure,149,35,High
+Maximum exposure,150,10,High
+Maximum exposure,151,13,High
+Maximum exposure,152,12,High
+Maximum exposure,153,51,High
+Maximum exposure,154,17,High
+Maximum exposure,155,24,High
+Maximum exposure,156,141,Low
+Maximum exposure,157,129,High
+Maximum exposure,158,20,High
+Maximum exposure,159,70,High
+Maximum exposure,160,23,High
+Maximum exposure,161,128,High
+Maximum exposure,162,74,High
+Maximum exposure,163,63,High
+Maximum exposure,164,30,High
+Maximum exposure,165,14,High
+Maximum exposure,166,18,High
+Maximum exposure,167,9,High
+Maximum exposure,168,36,High
+Maximum exposure,169,19,High
+Maximum exposure,170,38,High
+Maximum exposure,171,61,High
+Maximum exposure,172,31,High
+Maximum exposure,173,119,High
+Maximum exposure,174,161,High
+Maximum exposure,175,37,High
+Maximum exposure,176,38,High
+Maximum exposure,177,136,High
+Maximum exposure,178,13,High
+Maximum exposure,179,14,High
+Maximum exposure,180,49,High
+Maximum exposure,181,408,Low
+Maximum exposure,182,49,High
+Maximum exposure,183,214,Low
+Maximum exposure,184,112,High
+Maximum exposure,185,16,High
+Maximum exposure,186,19,High
+Maximum exposure,187,35,High
+Maximum exposure,188,37,High
+Maximum exposure,189,51,High
+Maximum exposure,190,59,High
+Maximum exposure,191,17,High
+Maximum exposure,192,34,High
+Maximum exposure,193,497,High
+Maximum exposure,194,24,High
+Maximum exposure,195,14,High
+Maximum exposure,196,19,High
+Maximum exposure,197,20,High
+Maximum exposure,198,192,Low
+Maximum exposure,199,51,High
+Maximum exposure,200,30,High
+Maximum exposure,201,19,High
+Maximum exposure,202,51,High
+Maximum exposure,203,280,Low
+Maximum exposure,204,204,Low
+Maximum exposure,205,279,Low
+Maximum exposure,206,14,High
+Maximum exposure,207,12,High
+Maximum exposure,208,149,High
+Maximum exposure,209,11,High
+Maximum exposure,210,273,High
+Maximum exposure,211,23,High
+Maximum exposure,212,119,High
+Maximum exposure,213,632,Low
+Maximum exposure,214,208,High
+Maximum exposure,215,354,High
+Maximum exposure,216,18,High
+Maximum exposure,217,43,High
+Maximum exposure,218,43,High
+Maximum exposure,219,36,High
+Maximum exposure,220,127,Low
+Maximum exposure,221,13,High
+Maximum exposure,222,29,High
+Maximum exposure,223,106,Low
+Maximum exposure,224,22,High
+Maximum exposure,225,389,Low
+Maximum exposure,226,27,High
+Maximum exposure,227,39,High
+Maximum exposure,228,22,High
+Maximum exposure,229,22,High
+Maximum exposure,230,16,High
+Maximum exposure,231,188,Low
+Maximum exposure,232,16,High
+Maximum exposure,233,27,High
+Maximum exposure,234,25,High
+Maximum exposure,235,52,High
+Maximum exposure,236,125,High
+Maximum exposure,237,673,High
+Maximum exposure,238,281,Low
+Maximum exposure,239,14,High
+Maximum exposure,240,23,High
+Maximum exposure,241,46,High
+Maximum exposure,242,430,High
+Maximum exposure,243,113,High
+Maximum exposure,244,20,High
+Maximum exposure,245,56,High
+Maximum exposure,246,27,High
+Maximum exposure,247,35,High
+Maximum exposure,248,25,High
+Maximum exposure,249,25,High
+Maximum exposure,250,24,High
+Maximum exposure,251,34,High
+Maximum exposure,252,38,High
+Maximum exposure,253,140,Low
+Maximum exposure,254,21,High
+Maximum exposure,255,48,High
+Maximum exposure,256,234,High
+Maximum exposure,257,36,High
+Maximum exposure,258,34,High
+Maximum exposure,259,117,Low
+Maximum exposure,260,11,High
+Maximum exposure,261,24,High
+Maximum exposure,262,47,High
+Maximum exposure,263,36,High
+Maximum exposure,264,24,High
+Maximum exposure,265,12,High
+Maximum exposure,266,34,High
+Maximum exposure,267,44,High
+Maximum exposure,268,20,High
+Maximum exposure,269,36,High
+Maximum exposure,270,232,High
+Maximum exposure,271,484,High
+Maximum exposure,272,22,High
+Maximum exposure,273,70,High
+Maximum exposure,274,374,High
+Maximum exposure,275,31,High
+Maximum exposure,276,21,High
+Maximum exposure,277,82,High
+Maximum exposure,278,46,High
+Maximum exposure,279,372,High
+Maximum exposure,280,64,High
+Maximum exposure,281,10,High
+Maximum exposure,282,71,Low
+Maximum exposure,283,128,High
+Maximum exposure,284,129,High
+Maximum exposure,285,147,High
+Maximum exposure,286,55,High
+Maximum exposure,287,234,High
+Maximum exposure,288,45,High
+Maximum exposure,289,21,High
+Maximum exposure,290,26,High
+Maximum exposure,291,51,High
+Maximum exposure,292,47,High
+Maximum exposure,293,298,Low
+Maximum exposure,294,19,High
+Maximum exposure,295,32,High
+Maximum exposure,296,59,High
+Maximum exposure,297,20,High
+Maximum exposure,298,16,High
+Maximum exposure,299,32,High
+Maximum exposure,300,24,High
+Maximum exposure,301,15,High
+Maximum exposure,302,79,High
+Maximum exposure,303,309,High
+Maximum exposure,304,19,High
+Maximum exposure,305,30,High
+Maximum exposure,306,64,High
+Maximum exposure,307,183,High
+Maximum exposure,308,11,High
+Maximum exposure,309,12,High
+Maximum exposure,310,26,High
+Maximum exposure,311,13,High
+Maximum exposure,312,245,Low
+Maximum exposure,313,101,High
+Maximum exposure,314,40,High
+Maximum exposure,315,45,High
+Maximum exposure,316,33,High
+Maximum exposure,317,109,Low
+Maximum exposure,318,16,High
+Maximum exposure,319,26,High
+Maximum exposure,320,48,High
+Maximum exposure,321,127,Low
+Maximum exposure,322,27,High
+Maximum exposure,323,222,High
+Maximum exposure,324,65,High
+Maximum exposure,325,250,High
+Maximum exposure,326,20,High
+Maximum exposure,327,22,High
+Maximum exposure,328,34,High
+Maximum exposure,329,20,High
+Maximum exposure,330,37,High
+Maximum exposure,331,128,High
+Maximum exposure,332,198,High
+Maximum exposure,333,63,High
+Maximum exposure,334,96,High
+Maximum exposure,335,551,Low
+Maximum exposure,336,482,High
+Maximum exposure,337,23,High
+Maximum exposure,338,687,High
+Maximum exposure,339,62,High
+Maximum exposure,340,18,High
+Maximum exposure,341,21,High
+Maximum exposure,342,48,High
+Maximum exposure,343,59,High
+Maximum exposure,344,21,High
+Maximum exposure,345,16,High
+Maximum exposure,346,187,Low
+Maximum exposure,347,24,High
+Maximum exposure,348,103,High
+Maximum exposure,349,156,High
+Maximum exposure,350,884,Low
+Maximum exposure,351,10,High
+Maximum exposure,352,16,High
+Maximum exposure,353,26,High
+Maximum exposure,354,12,High
+Maximum exposure,355,33,High
+Maximum exposure,356,21,High
+Maximum exposure,357,86,High
+Maximum exposure,358,23,High
+Maximum exposure,359,53,High
+Maximum exposure,360,51,High
+Maximum exposure,361,66,High
+Maximum exposure,362,64,High
+Maximum exposure,363,87,High
+Maximum exposure,364,63,High
+Maximum exposure,365,428,High
+Maximum exposure,366,39,High
+Maximum exposure,367,774,Low
+Maximum exposure,368,320,Low
+Maximum exposure,369,65,High
+Maximum exposure,370,79,High
+Maximum exposure,371,77,Low
+Maximum exposure,372,167,High
+Maximum exposure,373,159,High
+Maximum exposure,374,35,High
+Maximum exposure,375,73,High
+Maximum exposure,376,61,High
+Maximum exposure,377,21,High
+Maximum exposure,378,9,High
+Maximum exposure,379,45,High
+Maximum exposure,380,23,High
+Maximum exposure,381,17,High
+Maximum exposure,382,59,High
+Maximum exposure,383,230,High
+Maximum exposure,384,81,High
+Maximum exposure,385,377,High
+Maximum exposure,386,293,High
+Maximum exposure,387,143,High
+Maximum exposure,388,39,High
+Maximum exposure,389,44,High
+Maximum exposure,390,43,High
+Maximum exposure,391,44,High
+Maximum exposure,392,250,High
+Maximum exposure,393,33,High
+Maximum exposure,394,24,High
+Maximum exposure,395,305,High
+Maximum exposure,396,686,High
+Maximum exposure,397,17,High
+Maximum exposure,398,23,High
+Maximum exposure,399,21,High
+Maximum exposure,400,10,High
+Maximum exposure,401,46,High
+Maximum exposure,402,18,High
+Maximum exposure,403,39,High
+Maximum exposure,404,107,High
+Maximum exposure,405,36,High
+Maximum exposure,406,17,High
+Maximum exposure,407,38,High
+Maximum exposure,408,85,High
+Maximum exposure,409,23,High
+Maximum exposure,410,86,High
+Maximum exposure,411,435,Low
+Maximum exposure,412,16,High
+Maximum exposure,413,460,High
+Maximum exposure,414,243,Low
+Maximum exposure,415,54,High
+Maximum exposure,416,20,High
+Maximum exposure,417,460,High
+Maximum exposure,418,43,High
+Maximum exposure,419,16,High
+Maximum exposure,420,45,High
+Maximum exposure,421,296,Low
+Maximum exposure,422,299,High
+Maximum exposure,423,25,High
+Maximum exposure,424,11,High
+Maximum exposure,425,12,High
+Maximum exposure,426,30,High
+Maximum exposure,427,72,High
+Maximum exposure,428,348,High
+Maximum exposure,429,56,High
+Maximum exposure,430,21,High
+Maximum exposure,431,29,High
+Maximum exposure,432,202,High
+Maximum exposure,433,176,High
+Maximum exposure,434,39,High
+Maximum exposure,435,18,High
+Maximum exposure,436,159,Low
+Maximum exposure,437,109,High
+Maximum exposure,438,30,High
+Maximum exposure,439,32,High
+Maximum exposure,440,24,High
+Maximum exposure,441,22,High
+Maximum exposure,442,13,High
+Maximum exposure,443,28,High
+Maximum exposure,444,248,Low
+Maximum exposure,445,23,High
+Maximum exposure,446,271,High
+Maximum exposure,447,14,High
+Maximum exposure,448,30,High
+Maximum exposure,449,19,High
+Maximum exposure,450,33,High
+Maximum exposure,451,65,High
+Maximum exposure,452,43,High
+Maximum exposure,453,27,High
+Maximum exposure,454,101,High
+Maximum exposure,455,31,High
+Maximum exposure,456,34,High
+Maximum exposure,457,24,High
+Maximum exposure,458,56,High
+Maximum exposure,459,41,High
+Maximum exposure,460,26,High
+Maximum exposure,461,41,High
+Maximum exposure,462,39,High
+Maximum exposure,463,13,High
+Maximum exposure,464,288,High
+Maximum exposure,465,22,High
+Maximum exposure,466,105,High
+Maximum exposure,467,20,High
+Maximum exposure,468,121,Low
+Maximum exposure,469,16,High
+Maximum exposure,470,616,High
+Maximum exposure,471,33,High
+Maximum exposure,472,179,High
+Maximum exposure,473,34,High
+Maximum exposure,474,90,High
+Maximum exposure,475,267,High
+Maximum exposure,476,151,High
+Maximum exposure,477,24,High
+Maximum exposure,478,10,High
+Maximum exposure,479,39,High
+Maximum exposure,480,244,Low
+Maximum exposure,481,94,High
+Maximum exposure,482,233,Low
+Maximum exposure,483,137,Low
+Maximum exposure,484,152,High
+Maximum exposure,485,42,High
+Maximum exposure,486,19,High
+Maximum exposure,487,38,High
+Maximum exposure,488,84,High
+Maximum exposure,489,20,High
+Maximum exposure,490,337,High
+Maximum exposure,491,33,High
+Maximum exposure,492,24,High
+Maximum exposure,493,42,High
+Maximum exposure,494,27,High
+Maximum exposure,495,30,High
+Maximum exposure,496,28,High
+Maximum exposure,497,23,High
+Maximum exposure,498,31,High
+Maximum exposure,499,158,High
+Maximum exposure,500,28,High
+Maximum exposure,501,30,High
+Maximum exposure,502,76,High
+Maximum exposure,503,64,High
+Maximum exposure,504,215,High
+Maximum exposure,505,29,High
+Maximum exposure,506,244,Low
+Maximum exposure,507,332,Low
+Maximum exposure,508,387,Low
+Maximum exposure,509,28,High
+Maximum exposure,510,29,High
+Maximum exposure,511,89,High
+Maximum exposure,512,55,High
+Maximum exposure,513,349,High
+Maximum exposure,514,302,Low
+Maximum exposure,515,54,High
+Maximum exposure,516,25,High
+Maximum exposure,517,19,High
+Maximum exposure,518,301,High
+Maximum exposure,519,98,High
+Maximum exposure,520,273,Low
+Maximum exposure,521,22,High
+Maximum exposure,522,79,High
+Maximum exposure,523,32,High
+Maximum exposure,524,214,Low
+Maximum exposure,525,165,High
+Maximum exposure,526,15,High
+Maximum exposure,527,20,High
+Maximum exposure,528,70,High
+Maximum exposure,529,223,High
+Maximum exposure,530,39,High
+Maximum exposure,531,70,High
+Maximum exposure,532,170,High
+Maximum exposure,533,18,High
+Maximum exposure,534,26,High
+Maximum exposure,535,35,High
+Maximum exposure,536,94,High
+Maximum exposure,537,300,Low
+Maximum exposure,538,138,Low
+Maximum exposure,539,25,High
+Maximum exposure,540,93,High
+Maximum exposure,541,368,High
+Maximum exposure,542,100,High
+Maximum exposure,543,51,High
+Maximum exposure,544,44,High
+Maximum exposure,545,172,Low
+Maximum exposure,546,36,High
+Maximum exposure,547,346,High
+Maximum exposure,548,536,High
+Maximum exposure,549,21,High
+Maximum exposure,550,23,High
+Maximum exposure,551,458,Low
+Maximum exposure,552,50,High
+Maximum exposure,553,339,High
+Maximum exposure,554,235,High
+Maximum exposure,555,22,High
+Maximum exposure,556,36,High
+Maximum exposure,557,20,High
+Maximum exposure,558,13,High
+Maximum exposure,559,29,High
+Maximum exposure,560,106,High
+Maximum exposure,561,18,High
+Maximum exposure,562,67,High
+Maximum exposure,563,287,High
+Maximum exposure,564,11,High
+Maximum exposure,565,551,Low
+Maximum exposure,566,51,High
+Maximum exposure,567,133,High
+Maximum exposure,568,107,High
+Maximum exposure,569,258,High
+Maximum exposure,570,19,High
+Maximum exposure,571,11,High
+Maximum exposure,572,23,High
+Maximum exposure,573,104,High
+Maximum exposure,574,10,High
+Maximum exposure,575,47,High
+Maximum exposure,576,348,Low
+Maximum exposure,577,74,High
+Maximum exposure,578,21,High
+Maximum exposure,579,13,High
+Maximum exposure,580,9,High
+Maximum exposure,581,18,High
+Maximum exposure,582,53,High
+Maximum exposure,583,15,High
+Maximum exposure,584,388,Low
+Maximum exposure,585,102,High
+Maximum exposure,586,538,High
+Maximum exposure,587,39,High
+Maximum exposure,588,96,High
+Maximum exposure,589,51,High
+Maximum exposure,590,52,High
+Maximum exposure,591,92,High
+Maximum exposure,592,18,High
+Maximum exposure,593,29,High
+Maximum exposure,594,126,Low
+Maximum exposure,595,59,High
+Maximum exposure,596,58,High
+Maximum exposure,597,214,High
+Maximum exposure,598,37,High
+Maximum exposure,599,20,High
+Maximum exposure,600,16,High
+Maximum exposure,601,20,High
+Maximum exposure,602,10,High
+Maximum exposure,603,19,High
+Maximum exposure,604,19,High
+Maximum exposure,605,26,High
+Maximum exposure,606,17,High
+Maximum exposure,607,43,High
+Maximum exposure,608,51,High
+Maximum exposure,609,79,Low
+Maximum exposure,610,177,High
+Maximum exposure,611,14,High
+Maximum exposure,612,50,High
+Maximum exposure,613,45,High
+Maximum exposure,614,26,High
+Maximum exposure,615,107,High
+Maximum exposure,616,126,High
+Maximum exposure,617,361,High
+Maximum exposure,618,32,High
+Maximum exposure,619,299,High
+Maximum exposure,620,98,High
+Maximum exposure,621,130,High
+Maximum exposure,622,301,High
+Maximum exposure,623,373,Low
+Maximum exposure,624,32,High
+Maximum exposure,625,174,High
+Maximum exposure,626,18,High
+Maximum exposure,627,82,High
+Maximum exposure,628,352,High
+Maximum exposure,629,841,High
+Maximum exposure,630,44,High
+Maximum exposure,631,22,High
+Maximum exposure,632,131,High
+Maximum exposure,633,32,High
+Maximum exposure,634,216,High
+Maximum exposure,635,20,High
+Maximum exposure,636,41,High
+Maximum exposure,637,456,High
+Maximum exposure,638,13,High
+Maximum exposure,639,17,High
+Maximum exposure,640,487,Low
+Maximum exposure,641,51,High
+Maximum exposure,642,87,High
+Maximum exposure,643,25,High
+Maximum exposure,644,708,High
+Maximum exposure,645,12,High
+Maximum exposure,646,14,High
+Maximum exposure,647,40,High
+Maximum exposure,648,17,High
+Maximum exposure,649,22,High
+Maximum exposure,650,31,High
+Maximum exposure,651,46,High
+Maximum exposure,652,14,High
+Maximum exposure,653,12,High
+Maximum exposure,654,174,High
+Maximum exposure,655,146,High
+Maximum exposure,656,82,High
+Maximum exposure,657,177,Low
+Maximum exposure,658,24,High
+Maximum exposure,659,140,High
+Maximum exposure,660,14,High
+Maximum exposure,661,16,High
+Maximum exposure,662,29,High
+Maximum exposure,663,139,High
+Maximum exposure,664,21,High
+Maximum exposure,665,59,High
+Maximum exposure,666,33,High
+Maximum exposure,667,18,High
+Maximum exposure,668,21,High
+Maximum exposure,669,32,High
+Maximum exposure,670,106,High
+Maximum exposure,671,17,High
+Maximum exposure,672,26,High
+Maximum exposure,673,114,High
+Maximum exposure,674,43,High
+Maximum exposure,675,347,High
+Maximum exposure,676,50,High
+Maximum exposure,677,15,High
+Maximum exposure,678,255,High
+Maximum exposure,679,199,High
+Maximum exposure,680,424,High
+Maximum exposure,681,43,High
+Maximum exposure,682,213,Low
+Maximum exposure,683,257,Low
+Maximum exposure,684,36,High
+Maximum exposure,685,17,High
+Maximum exposure,686,25,High
+Maximum exposure,687,277,High
+Maximum exposure,688,26,High
+Maximum exposure,689,12,High
+Maximum exposure,690,100,High
+Maximum exposure,691,440,Low
+Maximum exposure,692,144,Low
+Maximum exposure,693,215,Low
+Maximum exposure,694,46,High
+Maximum exposure,695,13,High
+Maximum exposure,696,89,High
+Maximum exposure,697,76,High
+Maximum exposure,698,10,High
+Maximum exposure,699,64,High
+Maximum exposure,700,24,High
+Maximum exposure,701,36,High
+Maximum exposure,702,9,High
+Maximum exposure,703,105,High
+Maximum exposure,704,15,High
+Maximum exposure,705,65,High
+Maximum exposure,706,54,High
+Maximum exposure,707,50,High
+Maximum exposure,708,17,High
+Maximum exposure,709,57,High
+Maximum exposure,710,174,High
+Maximum exposure,711,72,High
+Maximum exposure,712,16,High
+Maximum exposure,713,44,High
+Maximum exposure,714,455,High
+Maximum exposure,715,94,High
+Maximum exposure,716,375,Low
+Maximum exposure,717,26,High
+Maximum exposure,718,35,High
+Maximum exposure,719,41,High
+Maximum exposure,720,31,High
+Maximum exposure,721,16,High
+Maximum exposure,722,104,Low
+Maximum exposure,723,432,High
+Maximum exposure,724,10,High
+Maximum exposure,725,268,Low
+Maximum exposure,726,22,High
+Maximum exposure,727,72,High
+Maximum exposure,728,32,High
+Maximum exposure,729,15,High
+Maximum exposure,730,11,High
+Maximum exposure,731,68,High
+Maximum exposure,732,20,High
+Maximum exposure,733,13,High
+Maximum exposure,734,21,High
+Maximum exposure,735,127,High
+Maximum exposure,736,56,High
+Maximum exposure,737,273,High
+Maximum exposure,738,276,High
+Maximum exposure,739,186,High
+Maximum exposure,740,49,High
+Maximum exposure,741,35,High
+Maximum exposure,742,121,High
+Maximum exposure,743,43,High
+Maximum exposure,744,58,High
+Maximum exposure,745,47,High
+Maximum exposure,746,55,High
+Maximum exposure,747,85,High
+Maximum exposure,748,16,High
+Maximum exposure,749,183,High
+Maximum exposure,750,24,High
+Maximum exposure,751,134,Low
+Maximum exposure,752,612,Low
+Maximum exposure,753,815,High
+Maximum exposure,754,29,High
+Maximum exposure,755,307,High
+Maximum exposure,756,85,Low
+Maximum exposure,757,75,High
+Maximum exposure,758,539,High
+Maximum exposure,759,116,High
+Maximum exposure,760,36,High
+Maximum exposure,761,32,High
+Maximum exposure,762,477,Low
+Maximum exposure,763,170,Low
+Maximum exposure,764,22,High
+Maximum exposure,765,26,High
+Maximum exposure,766,143,Low
+Maximum exposure,767,271,Low
+Maximum exposure,768,18,High
+Maximum exposure,769,31,High
+Maximum exposure,770,51,High
+Maximum exposure,771,17,High
+Maximum exposure,772,54,High
+Maximum exposure,773,532,High
+Maximum exposure,774,112,High
+Maximum exposure,775,24,High
+Maximum exposure,776,229,High
+Maximum exposure,777,167,High
+Maximum exposure,778,12,High
+Maximum exposure,779,16,High
+Maximum exposure,780,23,High
+Maximum exposure,781,50,High
+Maximum exposure,782,226,High
+Maximum exposure,783,32,High
+Maximum exposure,784,39,High
+Maximum exposure,785,117,High
+Maximum exposure,786,39,High
+Maximum exposure,787,18,High
+Maximum exposure,788,483,High
+Maximum exposure,789,12,High
+Maximum exposure,790,324,Low
+Maximum exposure,791,152,High
+Maximum exposure,792,266,Low
+Maximum exposure,793,32,High
+Maximum exposure,794,34,High
+Maximum exposure,795,402,Low
+Maximum exposure,796,498,High
+Maximum exposure,797,35,High
+Maximum exposure,798,177,High
+Maximum exposure,799,271,Low
+Maximum exposure,800,279,Low
+Maximum exposure,801,35,High
+Maximum exposure,802,29,High
+Maximum exposure,803,100,High
+Maximum exposure,804,121,High
+Maximum exposure,805,75,High
+Maximum exposure,806,14,High
+Maximum exposure,807,127,High
+Maximum exposure,808,146,Low
+Maximum exposure,809,52,High
+Maximum exposure,810,72,High
+Maximum exposure,811,25,High
+Maximum exposure,812,264,High
+Maximum exposure,813,254,High
+Maximum exposure,814,227,High
+Maximum exposure,815,32,High
+Maximum exposure,816,26,High
+Maximum exposure,817,9,High
+Maximum exposure,818,79,High
+Maximum exposure,819,54,High
+Maximum exposure,820,23,High
+Maximum exposure,821,21,High
+Maximum exposure,822,15,High
+Maximum exposure,823,22,High
+Maximum exposure,824,56,High
+Maximum exposure,825,493,High
+Maximum exposure,826,58,High
+Maximum exposure,827,15,High
+Maximum exposure,828,277,High
+Maximum exposure,829,568,High
+Maximum exposure,830,35,High
+Maximum exposure,831,34,High
+Maximum exposure,832,14,High
+Maximum exposure,833,33,High
+Maximum exposure,834,140,High
+Maximum exposure,835,10,High
+Maximum exposure,836,37,High
+Maximum exposure,837,48,High
+Maximum exposure,838,27,High
+Maximum exposure,839,21,High
+Maximum exposure,840,144,Low
+Maximum exposure,841,31,High
+Maximum exposure,842,82,High
+Maximum exposure,843,30,High
+Maximum exposure,844,18,High
+Maximum exposure,845,393,High
+Maximum exposure,846,131,High
+Maximum exposure,847,110,High
+Maximum exposure,848,650,High
+Maximum exposure,849,20,High
+Maximum exposure,850,32,High
+Maximum exposure,851,11,High
+Maximum exposure,852,24,High
+Maximum exposure,853,25,High
+Maximum exposure,854,15,High
+Maximum exposure,855,21,High
+Maximum exposure,856,22,High
+Maximum exposure,857,157,High
+Maximum exposure,858,39,High
+Maximum exposure,859,56,High
+Maximum exposure,860,176,High
+Maximum exposure,861,15,High
+Maximum exposure,862,47,High
+Maximum exposure,863,226,Low
+Maximum exposure,864,11,High
+Maximum exposure,865,24,High
+Maximum exposure,866,69,High
+Maximum exposure,867,50,High
+Maximum exposure,868,28,High
+Maximum exposure,869,433,Low
+Maximum exposure,870,20,High
+Maximum exposure,871,73,High
+Maximum exposure,872,146,High
+Maximum exposure,873,32,High
+Maximum exposure,874,418,Low
+Maximum exposure,875,23,High
+Maximum exposure,876,13,High
+Maximum exposure,877,52,High
+Maximum exposure,878,59,High
+Maximum exposure,879,53,High
+Maximum exposure,880,17,High
+Maximum exposure,881,28,High
+Maximum exposure,882,460,Low
+Maximum exposure,883,104,High
+Maximum exposure,884,161,High
+Maximum exposure,885,31,High
+Maximum exposure,886,33,High
+Maximum exposure,887,38,High
+Maximum exposure,888,18,High
+Maximum exposure,889,53,High
+Maximum exposure,890,41,High
+Maximum exposure,891,647,High
+Maximum exposure,892,71,High
+Maximum exposure,893,204,Low
+Maximum exposure,894,88,High
+Maximum exposure,895,36,High
+Maximum exposure,896,24,High
+Maximum exposure,897,49,High
+Maximum exposure,898,22,High
+Maximum exposure,899,13,High
+Maximum exposure,900,22,High
+Maximum exposure,901,12,High
+Maximum exposure,902,27,High
+Maximum exposure,903,371,High
+Maximum exposure,904,124,High
+Maximum exposure,905,43,High
+Maximum exposure,906,66,High
+Maximum exposure,907,19,High
+Maximum exposure,908,180,High
+Maximum exposure,909,32,High
+Maximum exposure,910,87,High
+Maximum exposure,911,34,High
+Maximum exposure,912,31,High
+Maximum exposure,913,52,High
+Maximum exposure,914,44,High
+Maximum exposure,915,20,High
+Maximum exposure,916,19,High
+Maximum exposure,917,29,High
+Maximum exposure,918,32,High
+Maximum exposure,919,78,High
+Maximum exposure,920,45,High
+Maximum exposure,921,36,High
+Maximum exposure,922,408,Low
+Maximum exposure,923,217,High
+Maximum exposure,924,55,High
+Maximum exposure,925,32,High
+Maximum exposure,926,30,High
+Maximum exposure,927,97,High
+Maximum exposure,928,29,High
+Maximum exposure,929,65,High
+Maximum exposure,930,16,High
+Maximum exposure,931,153,High
+Maximum exposure,932,30,High
+Maximum exposure,933,15,High
+Maximum exposure,934,54,High
+Maximum exposure,935,60,High
+Maximum exposure,936,19,High
+Maximum exposure,937,59,High
+Maximum exposure,938,77,High
+Maximum exposure,939,363,High
+Maximum exposure,940,753,High
+Maximum exposure,941,14,High
+Maximum exposure,942,43,High
+Maximum exposure,943,154,High
+Maximum exposure,944,54,High
+Maximum exposure,945,119,Low
+Maximum exposure,946,47,High
+Maximum exposure,947,68,High
+Maximum exposure,948,20,High
+Maximum exposure,949,35,High
+Maximum exposure,950,78,High
+Maximum exposure,951,24,High
+Maximum exposure,952,33,High
+Maximum exposure,953,296,High
+Maximum exposure,954,345,High
+Maximum exposure,955,153,High
+Maximum exposure,956,15,High
+Maximum exposure,957,18,High
+Maximum exposure,958,30,High
+Maximum exposure,959,16,High
+Maximum exposure,960,431,High
+Maximum exposure,961,23,High
+Maximum exposure,962,42,High
+Maximum exposure,963,79,High
+Maximum exposure,964,106,High
+Maximum exposure,965,55,High
+Maximum exposure,966,31,High
+Maximum exposure,967,56,High
+Maximum exposure,968,22,High
+Maximum exposure,969,15,High
+Maximum exposure,970,641,Low
+Maximum exposure,971,26,High
+Maximum exposure,972,243,High
+Maximum exposure,973,24,High
+Maximum exposure,974,18,High
+Maximum exposure,975,42,High
+Maximum exposure,976,15,High
+Maximum exposure,977,39,High
+Maximum exposure,978,1221,High
+Maximum exposure,979,18,High
+Maximum exposure,980,15,High
+Maximum exposure,981,16,High
+Maximum exposure,982,13,High
+Maximum exposure,983,20,High
+Maximum exposure,984,218,Low
+Maximum exposure,985,34,High
+Maximum exposure,986,54,High
+Maximum exposure,987,74,High
+Maximum exposure,988,76,High
+Maximum exposure,989,95,High
+Maximum exposure,990,89,High
+Maximum exposure,991,47,High
+Maximum exposure,992,34,High
+Maximum exposure,993,27,High
+Maximum exposure,994,40,High
+Maximum exposure,995,51,High
+Maximum exposure,996,381,High
+Maximum exposure,997,60,High
+Maximum exposure,998,66,High
+Maximum exposure,999,28,High
+Maximum exposure,1000,51,High
+Uniform random,1,549,Low
+Uniform random,2,88,High
+Uniform random,3,105,High
+Uniform random,4,119,High
+Uniform random,5,76,High
+Uniform random,6,531,High
+Uniform random,7,88,High
+Uniform random,8,244,High
+Uniform random,9,26,High
+Uniform random,10,243,Low
+Uniform random,11,21,High
+Uniform random,12,269,Low
+Uniform random,13,367,High
+Uniform random,14,27,High
+Uniform random,15,33,High
+Uniform random,16,32,High
+Uniform random,17,36,High
+Uniform random,18,274,High
+Uniform random,19,83,High
+Uniform random,20,119,High
+Uniform random,21,71,High
+Uniform random,22,48,High
+Uniform random,23,42,High
+Uniform random,24,18,High
+Uniform random,25,46,High
+Uniform random,26,162,High
+Uniform random,27,32,High
+Uniform random,28,128,High
+Uniform random,29,110,High
+Uniform random,30,57,High
+Uniform random,31,25,High
+Uniform random,32,125,High
+Uniform random,33,131,High
+Uniform random,34,97,High
+Uniform random,35,65,High
+Uniform random,36,221,Low
+Uniform random,37,79,High
+Uniform random,38,95,High
+Uniform random,39,501,High
+Uniform random,40,17,High
+Uniform random,41,36,High
+Uniform random,42,242,Low
+Uniform random,43,76,High
+Uniform random,44,22,High
+Uniform random,45,75,High
+Uniform random,46,167,High
+Uniform random,47,151,High
+Uniform random,48,140,Low
+Uniform random,49,21,High
+Uniform random,50,118,High
+Uniform random,51,62,High
+Uniform random,52,65,Low
+Uniform random,53,20,High
+Uniform random,54,47,High
+Uniform random,55,21,High
+Uniform random,56,634,Low
+Uniform random,57,312,High
+Uniform random,58,109,High
+Uniform random,59,12,High
+Uniform random,60,31,High
+Uniform random,61,151,High
+Uniform random,62,333,High
+Uniform random,63,106,High
+Uniform random,64,120,High
+Uniform random,65,35,High
+Uniform random,66,342,High
+Uniform random,67,90,High
+Uniform random,68,40,High
+Uniform random,69,292,Low
+Uniform random,70,88,High
+Uniform random,71,124,Low
+Uniform random,72,35,High
+Uniform random,73,110,Low
+Uniform random,74,40,High
+Uniform random,75,190,High
+Uniform random,76,134,Low
+Uniform random,77,25,High
+Uniform random,78,52,High
+Uniform random,79,93,High
+Uniform random,80,519,High
+Uniform random,81,95,High
+Uniform random,82,54,High
+Uniform random,83,150,High
+Uniform random,84,51,Low
+Uniform random,85,63,High
+Uniform random,86,24,High
+Uniform random,87,27,High
+Uniform random,88,173,Low
+Uniform random,89,284,High
+Uniform random,90,27,High
+Uniform random,91,186,Low
+Uniform random,92,206,High
+Uniform random,93,126,High
+Uniform random,94,119,High
+Uniform random,95,51,Low
+Uniform random,96,60,High
+Uniform random,97,279,Low
+Uniform random,98,525,High
+Uniform random,99,593,High
+Uniform random,100,190,High
+Uniform random,101,31,High
+Uniform random,102,21,High
+Uniform random,103,423,Low
+Uniform random,104,52,High
+Uniform random,105,24,High
+Uniform random,106,28,High
+Uniform random,107,127,High
+Uniform random,108,49,High
+Uniform random,109,30,High
+Uniform random,110,39,High
+Uniform random,111,329,High
+Uniform random,112,98,High
+Uniform random,113,66,High
+Uniform random,114,68,High
+Uniform random,115,395,Low
+Uniform random,116,120,Low
+Uniform random,117,59,High
+Uniform random,118,77,High
+Uniform random,119,168,Low
+Uniform random,120,48,High
+Uniform random,121,23,High
+Uniform random,122,47,High
+Uniform random,123,132,Low
+Uniform random,124,196,Low
+Uniform random,125,180,High
+Uniform random,126,85,High
+Uniform random,127,131,High
+Uniform random,128,172,Low
+Uniform random,129,50,High
+Uniform random,130,82,High
+Uniform random,131,105,High
+Uniform random,132,194,Low
+Uniform random,133,110,Low
+Uniform random,134,101,High
+Uniform random,135,44,High
+Uniform random,136,85,Low
+Uniform random,137,67,High
+Uniform random,138,62,High
+Uniform random,139,1028,Low
+Uniform random,140,222,Low
+Uniform random,141,177,Low
+Uniform random,142,67,High
+Uniform random,143,107,High
+Uniform random,144,57,High
+Uniform random,145,55,High
+Uniform random,146,44,High
+Uniform random,147,71,High
+Uniform random,148,43,High
+Uniform random,149,47,High
+Uniform random,150,81,High
+Uniform random,151,47,High
+Uniform random,152,370,High
+Uniform random,153,142,High
+Uniform random,154,83,High
+Uniform random,155,11,High
+Uniform random,156,358,Low
+Uniform random,157,125,Low
+Uniform random,158,14,High
+Uniform random,159,175,Low
+Uniform random,160,151,Low
+Uniform random,161,320,Low
+Uniform random,162,26,High
+Uniform random,163,21,High
+Uniform random,164,84,Low
+Uniform random,165,70,High
+Uniform random,166,182,High
+Uniform random,167,61,High
+Uniform random,168,111,High
+Uniform random,169,14,High
+Uniform random,170,115,High
+Uniform random,171,188,High
+Uniform random,172,38,High
+Uniform random,173,62,Low
+Uniform random,174,21,High
+Uniform random,175,31,High
+Uniform random,176,58,High
+Uniform random,177,11,High
+Uniform random,178,101,High
+Uniform random,179,55,High
+Uniform random,180,9,High
+Uniform random,181,71,High
+Uniform random,182,29,High
+Uniform random,183,22,High
+Uniform random,184,17,High
+Uniform random,185,406,Low
+Uniform random,186,75,High
+Uniform random,187,109,High
+Uniform random,188,299,High
+Uniform random,189,62,High
+Uniform random,190,225,High
+Uniform random,191,176,High
+Uniform random,192,539,Low
+Uniform random,193,399,High
+Uniform random,194,658,High
+Uniform random,195,60,High
+Uniform random,196,232,High
+Uniform random,197,119,Low
+Uniform random,198,149,High
+Uniform random,199,55,High
+Uniform random,200,59,High
+Uniform random,201,26,High
+Uniform random,202,88,High
+Uniform random,203,72,High
+Uniform random,204,51,High
+Uniform random,205,42,High
+Uniform random,206,31,High
+Uniform random,207,260,High
+Uniform random,208,384,Low
+Uniform random,209,160,Low
+Uniform random,210,108,High
+Uniform random,211,53,High
+Uniform random,212,241,Low
+Uniform random,213,369,Low
+Uniform random,214,222,High
+Uniform random,215,47,High
+Uniform random,216,230,High
+Uniform random,217,102,High
+Uniform random,218,102,High
+Uniform random,219,206,Low
+Uniform random,220,38,High
+Uniform random,221,30,High
+Uniform random,222,227,High
+Uniform random,223,120,Low
+Uniform random,224,247,High
+Uniform random,225,31,High
+Uniform random,226,223,High
+Uniform random,227,23,High
+Uniform random,228,119,High
+Uniform random,229,101,High
+Uniform random,230,136,Low
+Uniform random,231,88,High
+Uniform random,232,197,Low
+Uniform random,233,100,High
+Uniform random,234,458,Low
+Uniform random,235,66,High
+Uniform random,236,61,High
+Uniform random,237,65,High
+Uniform random,238,33,High
+Uniform random,239,180,High
+Uniform random,240,268,Low
+Uniform random,241,194,High
+Uniform random,242,57,High
+Uniform random,243,211,High
+Uniform random,244,82,Low
+Uniform random,245,46,High
+Uniform random,246,29,High
+Uniform random,247,73,High
+Uniform random,248,132,Low
+Uniform random,249,116,High
+Uniform random,250,83,High
+Uniform random,251,30,High
+Uniform random,252,463,High
+Uniform random,253,119,Low
+Uniform random,254,21,High
+Uniform random,255,137,High
+Uniform random,256,55,High
+Uniform random,257,109,High
+Uniform random,258,204,High
+Uniform random,259,286,Low
+Uniform random,260,50,High
+Uniform random,261,47,High
+Uniform random,262,45,High
+Uniform random,263,65,High
+Uniform random,264,27,High
+Uniform random,265,120,High
+Uniform random,266,82,High
+Uniform random,267,93,High
+Uniform random,268,267,Low
+Uniform random,269,54,High
+Uniform random,270,30,High
+Uniform random,271,233,Low
+Uniform random,272,40,High
+Uniform random,273,176,High
+Uniform random,274,50,High
+Uniform random,275,248,Low
+Uniform random,276,76,High
+Uniform random,277,129,High
+Uniform random,278,36,High
+Uniform random,279,131,High
+Uniform random,280,106,Low
+Uniform random,281,28,High
+Uniform random,282,66,Low
+Uniform random,283,39,High
+Uniform random,284,30,High
+Uniform random,285,140,High
+Uniform random,286,81,High
+Uniform random,287,73,High
+Uniform random,288,176,High
+Uniform random,289,21,High
+Uniform random,290,201,High
+Uniform random,291,60,High
+Uniform random,292,25,High
+Uniform random,293,95,Low
+Uniform random,294,58,High
+Uniform random,295,39,High
+Uniform random,296,315,Low
+Uniform random,297,33,High
+Uniform random,298,74,High
+Uniform random,299,280,High
+Uniform random,300,202,Low
+Uniform random,301,135,Low
+Uniform random,302,41,High
+Uniform random,303,238,High
+Uniform random,304,164,High
+Uniform random,305,58,High
+Uniform random,306,355,High
+Uniform random,307,28,High
+Uniform random,308,325,High
+Uniform random,309,38,High
+Uniform random,310,59,High
+Uniform random,311,76,High
+Uniform random,312,62,High
+Uniform random,313,114,High
+Uniform random,314,354,High
+Uniform random,315,113,High
+Uniform random,316,84,High
+Uniform random,317,105,Low
+Uniform random,318,200,High
+Uniform random,319,83,High
+Uniform random,320,35,High
+Uniform random,321,73,Low
+Uniform random,322,246,Low
+Uniform random,323,134,Low
+Uniform random,324,211,High
+Uniform random,325,351,High
+Uniform random,326,125,High
+Uniform random,327,70,High
+Uniform random,328,82,High
+Uniform random,329,113,High
+Uniform random,330,53,High
+Uniform random,331,49,High
+Uniform random,332,101,High
+Uniform random,333,70,High
+Uniform random,334,33,High
+Uniform random,335,30,High
+Uniform random,336,44,High
+Uniform random,337,26,High
+Uniform random,338,593,High
+Uniform random,339,56,High
+Uniform random,340,118,High
+Uniform random,341,86,High
+Uniform random,342,59,High
+Uniform random,343,197,High
+Uniform random,344,76,High
+Uniform random,345,127,High
+Uniform random,346,217,Low
+Uniform random,347,59,High
+Uniform random,348,127,Low
+Uniform random,349,120,High
+Uniform random,350,186,High
+Uniform random,351,9,High
+Uniform random,352,130,High
+Uniform random,353,129,Low
+Uniform random,354,72,High
+Uniform random,355,162,Low
+Uniform random,356,322,High
+Uniform random,357,177,High
+Uniform random,358,133,High
+Uniform random,359,58,High
+Uniform random,360,189,High
+Uniform random,361,86,High
+Uniform random,362,356,Low
+Uniform random,363,204,High
+Uniform random,364,32,Low
+Uniform random,365,87,Low
+Uniform random,366,284,Low
+Uniform random,367,164,High
+Uniform random,368,188,High
+Uniform random,369,124,High
+Uniform random,370,78,High
+Uniform random,371,277,High
+Uniform random,372,67,High
+Uniform random,373,129,High
+Uniform random,374,281,High
+Uniform random,375,158,Low
+Uniform random,376,35,High
+Uniform random,377,195,High
+Uniform random,378,93,Low
+Uniform random,379,338,High
+Uniform random,380,99,High
+Uniform random,381,425,High
+Uniform random,382,47,High
+Uniform random,383,60,Low
+Uniform random,384,53,High
+Uniform random,385,113,High
+Uniform random,386,38,High
+Uniform random,387,20,High
+Uniform random,388,49,High
+Uniform random,389,105,High
+Uniform random,390,139,Low
+Uniform random,391,27,High
+Uniform random,392,135,Low
+Uniform random,393,152,High
+Uniform random,394,24,High
+Uniform random,395,50,High
+Uniform random,396,41,High
+Uniform random,397,25,High
+Uniform random,398,46,High
+Uniform random,399,325,High
+Uniform random,400,92,High
+Uniform random,401,123,High
+Uniform random,402,334,Low
+Uniform random,403,65,High
+Uniform random,404,112,High
+Uniform random,405,71,High
+Uniform random,406,164,High
+Uniform random,407,59,High
+Uniform random,408,107,High
+Uniform random,409,371,Low
+Uniform random,410,27,High
+Uniform random,411,52,High
+Uniform random,412,510,High
+Uniform random,413,379,High
+Uniform random,414,57,Low
+Uniform random,415,32,High
+Uniform random,416,32,High
+Uniform random,417,117,High
+Uniform random,418,118,High
+Uniform random,419,99,High
+Uniform random,420,312,High
+Uniform random,421,42,High
+Uniform random,422,42,High
+Uniform random,423,50,High
+Uniform random,424,108,High
+Uniform random,425,109,Low
+Uniform random,426,66,High
+Uniform random,427,95,High
+Uniform random,428,35,High
+Uniform random,429,123,Low
+Uniform random,430,119,Low
+Uniform random,431,62,High
+Uniform random,432,151,High
+Uniform random,433,36,High
+Uniform random,434,113,Low
+Uniform random,435,95,High
+Uniform random,436,36,High
+Uniform random,437,136,Low
+Uniform random,438,46,High
+Uniform random,439,41,High
+Uniform random,440,137,High
+Uniform random,441,103,High
+Uniform random,442,26,High
+Uniform random,443,244,High
+Uniform random,444,17,High
+Uniform random,445,215,High
+Uniform random,446,113,Low
+Uniform random,447,54,High
+Uniform random,448,32,High
+Uniform random,449,63,High
+Uniform random,450,86,High
+Uniform random,451,131,Low
+Uniform random,452,18,High
+Uniform random,453,209,High
+Uniform random,454,12,High
+Uniform random,455,222,High
+Uniform random,456,396,Low
+Uniform random,457,31,High
+Uniform random,458,39,High
+Uniform random,459,148,High
+Uniform random,460,46,High
+Uniform random,461,28,High
+Uniform random,462,23,High
+Uniform random,463,49,High
+Uniform random,464,36,High
+Uniform random,465,509,High
+Uniform random,466,36,High
+Uniform random,467,333,High
+Uniform random,468,55,High
+Uniform random,469,134,Low
+Uniform random,470,146,High
+Uniform random,471,79,High
+Uniform random,472,91,High
+Uniform random,473,150,High
+Uniform random,474,52,High
+Uniform random,475,60,High
+Uniform random,476,369,Low
+Uniform random,477,50,High
+Uniform random,478,81,High
+Uniform random,479,55,High
+Uniform random,480,84,High
+Uniform random,481,173,High
+Uniform random,482,238,High
+Uniform random,483,89,High
+Uniform random,484,189,High
+Uniform random,485,217,High
+Uniform random,486,72,High
+Uniform random,487,57,High
+Uniform random,488,45,High
+Uniform random,489,556,High
+Uniform random,490,32,High
+Uniform random,491,76,Low
+Uniform random,492,57,High
+Uniform random,493,331,High
+Uniform random,494,28,High
+Uniform random,495,64,High
+Uniform random,496,85,High
+Uniform random,497,89,High
+Uniform random,498,211,Low
+Uniform random,499,58,High
+Uniform random,500,113,High
+Uniform random,501,110,High
+Uniform random,502,125,Low
+Uniform random,503,199,High
+Uniform random,504,152,Low
+Uniform random,505,45,Low
+Uniform random,506,35,High
+Uniform random,507,122,High
+Uniform random,508,84,High
+Uniform random,509,125,High
+Uniform random,510,33,High
+Uniform random,511,84,High
+Uniform random,512,53,High
+Uniform random,513,108,Low
+Uniform random,514,163,High
+Uniform random,515,87,High
+Uniform random,516,46,High
+Uniform random,517,207,High
+Uniform random,518,66,High
+Uniform random,519,89,High
+Uniform random,520,174,High
+Uniform random,521,101,Low
+Uniform random,522,126,High
+Uniform random,523,38,High
+Uniform random,524,168,High
+Uniform random,525,155,Low
+Uniform random,526,189,High
+Uniform random,527,99,High
+Uniform random,528,159,High
+Uniform random,529,110,High
+Uniform random,530,46,High
+Uniform random,531,50,High
+Uniform random,532,179,Low
+Uniform random,533,43,High
+Uniform random,534,36,High
+Uniform random,535,50,High
+Uniform random,536,87,High
+Uniform random,537,145,High
+Uniform random,538,73,High
+Uniform random,539,39,High
+Uniform random,540,143,Low
+Uniform random,541,120,Low
+Uniform random,542,18,High
+Uniform random,543,46,High
+Uniform random,544,46,High
+Uniform random,545,17,High
+Uniform random,546,36,High
+Uniform random,547,444,Low
+Uniform random,548,113,High
+Uniform random,549,232,Low
+Uniform random,550,105,High
+Uniform random,551,260,High
+Uniform random,552,56,High
+Uniform random,553,34,High
+Uniform random,554,16,High
+Uniform random,555,55,High
+Uniform random,556,187,High
+Uniform random,557,55,High
+Uniform random,558,33,High
+Uniform random,559,216,High
+Uniform random,560,55,High
+Uniform random,561,52,High
+Uniform random,562,133,High
+Uniform random,563,341,High
+Uniform random,564,19,High
+Uniform random,565,39,High
+Uniform random,566,175,High
+Uniform random,567,80,High
+Uniform random,568,63,High
+Uniform random,569,84,High
+Uniform random,570,61,High
+Uniform random,571,329,High
+Uniform random,572,22,High
+Uniform random,573,311,High
+Uniform random,574,57,High
+Uniform random,575,26,High
+Uniform random,576,91,High
+Uniform random,577,25,High
+Uniform random,578,459,High
+Uniform random,579,135,High
+Uniform random,580,101,High
+Uniform random,581,112,High
+Uniform random,582,257,Low
+Uniform random,583,273,High
+Uniform random,584,48,High
+Uniform random,585,39,High
+Uniform random,586,56,High
+Uniform random,587,74,High
+Uniform random,588,29,High
+Uniform random,589,106,Low
+Uniform random,590,71,High
+Uniform random,591,165,High
+Uniform random,592,63,High
+Uniform random,593,108,High
+Uniform random,594,40,High
+Uniform random,595,103,Low
+Uniform random,596,377,Low
+Uniform random,597,115,High
+Uniform random,598,94,High
+Uniform random,599,25,High
+Uniform random,600,21,High
+Uniform random,601,21,High
+Uniform random,602,66,High
+Uniform random,603,421,Low
+Uniform random,604,59,High
+Uniform random,605,23,High
+Uniform random,606,59,High
+Uniform random,607,315,High
+Uniform random,608,105,High
+Uniform random,609,67,Low
+Uniform random,610,31,High
+Uniform random,611,22,High
+Uniform random,612,121,High
+Uniform random,613,22,High
+Uniform random,614,101,Low
+Uniform random,615,128,Low
+Uniform random,616,135,High
+Uniform random,617,152,Low
+Uniform random,618,200,High
+Uniform random,619,37,High
+Uniform random,620,98,High
+Uniform random,621,212,Low
+Uniform random,622,196,High
+Uniform random,623,128,High
+Uniform random,624,56,High
+Uniform random,625,189,High
+Uniform random,626,404,Low
+Uniform random,627,101,High
+Uniform random,628,67,High
+Uniform random,629,63,High
+Uniform random,630,51,Low
+Uniform random,631,76,Low
+Uniform random,632,27,High
+Uniform random,633,141,Low
+Uniform random,634,75,High
+Uniform random,635,242,High
+Uniform random,636,195,Low
+Uniform random,637,39,High
+Uniform random,638,31,High
+Uniform random,639,42,High
+Uniform random,640,22,High
+Uniform random,641,196,Low
+Uniform random,642,48,High
+Uniform random,643,86,Low
+Uniform random,644,103,High
+Uniform random,645,56,High
+Uniform random,646,105,High
+Uniform random,647,85,High
+Uniform random,648,130,High
+Uniform random,649,377,High
+Uniform random,650,395,Low
+Uniform random,651,207,Low
+Uniform random,652,293,High
+Uniform random,653,47,High
+Uniform random,654,53,High
+Uniform random,655,179,Low
+Uniform random,656,29,High
+Uniform random,657,21,High
+Uniform random,658,51,High
+Uniform random,659,53,High
+Uniform random,660,53,High
+Uniform random,661,33,High
+Uniform random,662,48,High
+Uniform random,663,15,High
+Uniform random,664,340,High
+Uniform random,665,389,Low
+Uniform random,666,29,High
+Uniform random,667,15,High
+Uniform random,668,102,High
+Uniform random,669,150,Low
+Uniform random,670,96,Low
+Uniform random,671,82,High
+Uniform random,672,146,Low
+Uniform random,673,117,Low
+Uniform random,674,29,High
+Uniform random,675,82,High
+Uniform random,676,115,High
+Uniform random,677,169,High
+Uniform random,678,39,High
+Uniform random,679,111,High
+Uniform random,680,35,High
+Uniform random,681,314,Low
+Uniform random,682,67,High
+Uniform random,683,56,High
+Uniform random,684,33,High
+Uniform random,685,36,High
+Uniform random,686,20,High
+Uniform random,687,58,High
+Uniform random,688,289,High
+Uniform random,689,69,High
+Uniform random,690,107,High
+Uniform random,691,171,High
+Uniform random,692,146,High
+Uniform random,693,38,High
+Uniform random,694,60,High
+Uniform random,695,78,High
+Uniform random,696,35,High
+Uniform random,697,21,High
+Uniform random,698,191,High
+Uniform random,699,64,High
+Uniform random,700,68,Low
+Uniform random,701,126,High
+Uniform random,702,34,High
+Uniform random,703,53,High
+Uniform random,704,296,Low
+Uniform random,705,36,High
+Uniform random,706,101,High
+Uniform random,707,20,High
+Uniform random,708,121,High
+Uniform random,709,31,High
+Uniform random,710,70,High
+Uniform random,711,226,High
+Uniform random,712,110,High
+Uniform random,713,30,High
+Uniform random,714,47,High
+Uniform random,715,15,High
+Uniform random,716,663,High
+Uniform random,717,10,High
+Uniform random,718,521,Low
+Uniform random,719,142,High
+Uniform random,720,338,High
+Uniform random,721,438,High
+Uniform random,722,21,High
+Uniform random,723,35,High
+Uniform random,724,271,Low
+Uniform random,725,152,High
+Uniform random,726,25,High
+Uniform random,727,16,High
+Uniform random,728,308,Low
+Uniform random,729,38,High
+Uniform random,730,25,High
+Uniform random,731,483,Low
+Uniform random,732,49,High
+Uniform random,733,179,High
+Uniform random,734,199,High
+Uniform random,735,97,High
+Uniform random,736,93,High
+Uniform random,737,42,High
+Uniform random,738,28,High
+Uniform random,739,30,High
+Uniform random,740,42,High
+Uniform random,741,353,High
+Uniform random,742,23,High
+Uniform random,743,469,High
+Uniform random,744,40,High
+Uniform random,745,204,High
+Uniform random,746,94,High
+Uniform random,747,22,High
+Uniform random,748,329,Low
+Uniform random,749,44,High
+Uniform random,750,18,High
+Uniform random,751,313,Low
+Uniform random,752,23,High
+Uniform random,753,184,Low
+Uniform random,754,48,Low
+Uniform random,755,417,Low
+Uniform random,756,74,High
+Uniform random,757,119,High
+Uniform random,758,143,High
+Uniform random,759,39,Low
+Uniform random,760,82,High
+Uniform random,761,20,High
+Uniform random,762,20,High
+Uniform random,763,44,High
+Uniform random,764,37,High
+Uniform random,765,101,High
+Uniform random,766,172,High
+Uniform random,767,299,Low
+Uniform random,768,37,High
+Uniform random,769,52,High
+Uniform random,770,73,High
+Uniform random,771,68,High
+Uniform random,772,97,High
+Uniform random,773,370,High
+Uniform random,774,248,Low
+Uniform random,775,96,Low
+Uniform random,776,273,Low
+Uniform random,777,269,Low
+Uniform random,778,36,High
+Uniform random,779,79,High
+Uniform random,780,105,Low
+Uniform random,781,63,High
+Uniform random,782,27,High
+Uniform random,783,111,High
+Uniform random,784,54,High
+Uniform random,785,69,High
+Uniform random,786,58,High
+Uniform random,787,86,Low
+Uniform random,788,225,High
+Uniform random,789,40,High
+Uniform random,790,24,High
+Uniform random,791,71,High
+Uniform random,792,25,High
+Uniform random,793,49,High
+Uniform random,794,91,Low
+Uniform random,795,50,High
+Uniform random,796,144,High
+Uniform random,797,351,Low
+Uniform random,798,305,High
+Uniform random,799,32,High
+Uniform random,800,141,High
+Uniform random,801,51,Low
+Uniform random,802,447,High
+Uniform random,803,75,High
+Uniform random,804,366,Low
+Uniform random,805,88,Low
+Uniform random,806,97,High
+Uniform random,807,121,Low
+Uniform random,808,467,High
+Uniform random,809,51,High
+Uniform random,810,282,High
+Uniform random,811,110,High
+Uniform random,812,49,Low
+Uniform random,813,70,High
+Uniform random,814,26,High
+Uniform random,815,80,Low
+Uniform random,816,191,High
+Uniform random,817,35,High
+Uniform random,818,92,Low
+Uniform random,819,57,High
+Uniform random,820,162,Low
+Uniform random,821,54,High
+Uniform random,822,66,High
+Uniform random,823,136,High
+Uniform random,824,168,High
+Uniform random,825,126,Low
+Uniform random,826,70,High
+Uniform random,827,182,Low
+Uniform random,828,34,High
+Uniform random,829,194,Low
+Uniform random,830,149,High
+Uniform random,831,159,Low
+Uniform random,832,176,Low
+Uniform random,833,16,High
+Uniform random,834,109,Low
+Uniform random,835,64,Low
+Uniform random,836,39,High
+Uniform random,837,328,High
+Uniform random,838,271,High
+Uniform random,839,188,Low
+Uniform random,840,304,Low
+Uniform random,841,28,High
+Uniform random,842,21,High
+Uniform random,843,55,High
+Uniform random,844,59,High
+Uniform random,845,54,High
+Uniform random,846,78,High
+Uniform random,847,77,High
+Uniform random,848,79,High
+Uniform random,849,25,High
+Uniform random,850,135,High
+Uniform random,851,68,High
+Uniform random,852,136,High
+Uniform random,853,106,High
+Uniform random,854,131,High
+Uniform random,855,132,High
+Uniform random,856,112,Low
+Uniform random,857,49,High
+Uniform random,858,248,Low
+Uniform random,859,44,High
+Uniform random,860,241,High
+Uniform random,861,192,High
+Uniform random,862,457,High
+Uniform random,863,138,Low
+Uniform random,864,33,High
+Uniform random,865,292,Low
+Uniform random,866,55,High
+Uniform random,867,257,High
+Uniform random,868,44,High
+Uniform random,869,33,High
+Uniform random,870,403,Low
+Uniform random,871,40,High
+Uniform random,872,34,Low
+Uniform random,873,106,High
+Uniform random,874,368,High
+Uniform random,875,346,High
+Uniform random,876,233,High
+Uniform random,877,112,High
+Uniform random,878,76,High
+Uniform random,879,278,Low
+Uniform random,880,217,Low
+Uniform random,881,278,High
+Uniform random,882,34,High
+Uniform random,883,19,High
+Uniform random,884,65,High
+Uniform random,885,121,Low
+Uniform random,886,97,High
+Uniform random,887,286,Low
+Uniform random,888,54,High
+Uniform random,889,144,Low
+Uniform random,890,289,Low
+Uniform random,891,37,High
+Uniform random,892,320,High
+Uniform random,893,48,Low
+Uniform random,894,202,Low
+Uniform random,895,511,High
+Uniform random,896,101,High
+Uniform random,897,94,High
+Uniform random,898,45,High
+Uniform random,899,202,High
+Uniform random,900,31,High
+Uniform random,901,151,High
+Uniform random,902,101,High
+Uniform random,903,80,High
+Uniform random,904,434,Low
+Uniform random,905,39,High
+Uniform random,906,48,High
+Uniform random,907,137,High
+Uniform random,908,303,Low
+Uniform random,909,47,High
+Uniform random,910,206,High
+Uniform random,911,303,High
+Uniform random,912,314,High
+Uniform random,913,56,Low
+Uniform random,914,32,Low
+Uniform random,915,116,High
+Uniform random,916,174,Low
+Uniform random,917,30,High
+Uniform random,918,119,High
+Uniform random,919,69,High
+Uniform random,920,147,High
+Uniform random,921,113,Low
+Uniform random,922,720,Low
+Uniform random,923,58,High
+Uniform random,924,66,Low
+Uniform random,925,104,High
+Uniform random,926,47,High
+Uniform random,927,214,Low
+Uniform random,928,109,Low
+Uniform random,929,68,High
+Uniform random,930,115,High
+Uniform random,931,48,High
+Uniform random,932,74,High
+Uniform random,933,109,High
+Uniform random,934,49,High
+Uniform random,935,51,High
+Uniform random,936,168,High
+Uniform random,937,55,High
+Uniform random,938,65,High
+Uniform random,939,22,High
+Uniform random,940,39,High
+Uniform random,941,106,High
+Uniform random,942,36,High
+Uniform random,943,152,High
+Uniform random,944,72,High
+Uniform random,945,362,High
+Uniform random,946,29,High
+Uniform random,947,197,High
+Uniform random,948,212,High
+Uniform random,949,152,Low
+Uniform random,950,147,Low
+Uniform random,951,155,High
+Uniform random,952,18,High
+Uniform random,953,44,Low
+Uniform random,954,44,High
+Uniform random,955,33,High
+Uniform random,956,42,High
+Uniform random,957,130,Low
+Uniform random,958,194,High
+Uniform random,959,110,High
+Uniform random,960,88,High
+Uniform random,961,85,Low
+Uniform random,962,31,High
+Uniform random,963,81,High
+Uniform random,964,91,High
+Uniform random,965,28,High
+Uniform random,966,260,High
+Uniform random,967,52,High
+Uniform random,968,210,High
+Uniform random,969,211,High
+Uniform random,970,97,High
+Uniform random,971,139,High
+Uniform random,972,42,High
+Uniform random,973,404,Low
+Uniform random,974,163,High
+Uniform random,975,292,High
+Uniform random,976,77,Low
+Uniform random,977,27,High
+Uniform random,978,342,High
+Uniform random,979,171,Low
+Uniform random,980,43,High
+Uniform random,981,140,Low
+Uniform random,982,139,Low
+Uniform random,983,61,High
+Uniform random,984,42,High
+Uniform random,985,28,High
+Uniform random,986,55,High
+Uniform random,987,262,Low
+Uniform random,988,80,High
+Uniform random,989,261,High
+Uniform random,990,238,High
+Uniform random,991,89,High
+Uniform random,992,63,High
+Uniform random,993,518,Low
+Uniform random,994,61,Low
+Uniform random,995,42,High
+Uniform random,996,125,High
+Uniform random,997,36,High
+Uniform random,998,30,High
+Uniform random,999,67,High
+Uniform random,1000,27,Low

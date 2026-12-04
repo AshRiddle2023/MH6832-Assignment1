@@ -1,0 +1,27 @@
+{
+  "sweeps": 446,
+  "vi_tolerance": 1e-10,
+  "stopping_difference": 9.558220881444868e-11,
+  "bellman_residual": 9.0803808916462e-11,
+  "stopping_error_bound": 1.8160619674745232e-09,
+  "residual_error_bound": 1.8160761783292384e-09,
+  "value_x0": 14.825758012408826,
+  "greedy_portfolio_x0": "P4",
+  "value_min": 5.470840519268943,
+  "value_max": 15.767216238136225,
+  "computation_seconds": 0.014902800001436844,
+  "validation": {
+    "status": "passed",
+    "direct_pairs": 6,
+    "direct_outcomes": 6144,
+    "direct_low_exits": 423,
+    "direct_high_exits": 318,
+    "direct_max_discrepancy": 8.881784197001252e-15,
+    "direct_absolute_tolerance": 1e-12,
+    "monotonicity_slack": 1e-12,
+    "scalar_reference_sweeps": 446,
+    "deterministic_repeat": true,
+    "saved_history_policy_actions_and_figure": true
+  },
+  "script_seconds_before_metrics_and_console": 2.3918722000089474
+}
